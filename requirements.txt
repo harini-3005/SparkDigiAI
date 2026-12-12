@@ -1,0 +1,12 @@
+streamlit
+google-genai
+python-dotenv
+pandas
+numpy
+Pillow
+opencv-python-headless
+scikit-learn
+plotly
+requests
+pydantic
+pytest

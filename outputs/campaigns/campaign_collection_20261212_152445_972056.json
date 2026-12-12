@@ -1,0 +1,1841 @@
+{
+    "brand_name": "EcoBloom",
+    "objective": "Increase Brand Awareness and Engagement",
+    "campaign_theme": "Sustainable Living and Zero-Waste Lifestyle",
+    "campaign_strategy": "A multi-platform, community-focused initiative designed to foster conscious consumer habits, zero-waste lifestyle choices, and environmental stewardship for EcoBloom. Utilizing high-performing video formats on Instagram and Facebook, alongside educational carousels and images on LinkedIn, this strategy leverages data-backed posting times and formats to elevate brand awareness and deepen community engagement without relying on aggressive promotional language.",
+    "total_campaigns": 10,
+    "historical_posts_analyzed": 100,
+    "historical_average_engagement": 5.16,
+    "brand_profile": {
+        "brand_name": "EcoBloom",
+        "brand_identity": "EcoBloom is a purpose-driven sustainable living and eco-friendly lifestyle brand dedicated to inspiring conscious consumer choices, environmental protection, and community-driven green habits.",
+        "personality": [
+            "Inspirational",
+            "Community-oriented",
+            "Conscious",
+            "Encouraging",
+            "Mindful"
+        ],
+        "primary_tone": "Inspirational",
+        "secondary_tones": [
+            "Welcoming",
+            "Educational",
+            "Engaging"
+        ],
+        "writing_style": "Clear, gentle, and action-oriented, frequently utilizing inviting questions, positive affirmations, and community-building prompts rather than aggressive sales tactics.",
+        "core_values": [
+            "Environmental Sustainability",
+            "Conscious Living",
+            "Community Empowerment",
+            "Mindful Consumption"
+        ],
+        "target_audience": "Environmentally conscious individuals, sustainable lifestyle practitioners, and everyday consumers looking to make small, impactful changes toward zero waste and greener living.",
+        "content_pillars": [
+            "Sustainability Education",
+            "Community Building",
+            "Eco-friendly Lifestyle & Habits",
+            "Conscious Consumption"
+        ],
+        "preferred_vocabulary": [
+            "sustainable",
+            "eco-friendly",
+            "conscious",
+            "greener",
+            "planet",
+            "mindful",
+            "zero waste",
+            "future generations"
+        ],
+        "avoid_vocabulary": [
+            "buy now",
+            "sale",
+            "trending",
+            "hurry up",
+            "cheap"
+        ],
+        "messaging_guidelines": [
+            "Focus on positive environmental impact and small, manageable lifestyle changes.",
+            "Engage the audience through collaborative questions and community-focused calls to action.",
+            "Avoid aggressive promotional language, discount-driven hooks, and anti-competitor messaging which conflict with the brand's core identity."
+        ],
+        "visual_identity": "Dominated by natural, earthy green and warm neutral color palettes (such as soft greens, pale yellows, and deep forest greens), emphasizing nature, minimalism, sustainability, and eco-friendly aesthetics.",
+        "preferred_cta": [
+            "What sustainable swap will you make next?",
+            "Join our green community.",
+            "Share your sustainable habits with us.",
+            "Save this post for later."
+        ],
+        "brand_voice_summary": "EcoBloom maintains a warm, inspiring, and collaborative voice centered around environmental stewardship. The brand consistently guides its audience through gentle encouragement, shared sustainable tips, and community engagement, strictly separating its authentic voice from outlier aggressive sales posts.",
+        "dominant_colors": [
+            "#A8D5BA",
+            "#FFF8E7",
+            "#FEF8E6",
+            "#A8D5B9",
+            "#A9D4B8"
+        ],
+        "total_posts_analyzed": 100,
+        "analysis_coverage": {
+            "text": 5,
+            "image": 5,
+            "video": 1
+        }
+    },
+    "campaigns": [
+        {
+            "campaign_name": "The Morning Ritual Shift",
+            "concept": "An intimate look into redesigning the morning coffee and self-care routine with minimal environmental footprint, inspiring everyday conscious choices.",
+            "platform": "Instagram",
+            "content_format": "Video",
+            "objective": "Increase Brand Awareness and Engagement",
+            "target_audience": "Environmentally conscious individuals and morning routine enthusiasts",
+            "content_pillar": "Eco-friendly Lifestyle & Habits",
+            "caption": "How does your morning brew greet the planet? Transitioning to a zero-waste morning routine doesn't require perfection—just mindful intention. From reusable filters to compostable grounds, every conscious choice shapes a greener tomorrow for future generations. What sustainable swap will you make next?",
+            "hooks": [
+                "Transform your morning routine into a planet-friendly ritual.",
+                "Three simple swaps to make your morning coffee zero-waste."
+            ],
+            "hashtags": [
+                "#EcoBloom",
+                "#SustainableLiving",
+                "#ZeroWaste"
+            ],
+            "call_to_action": "What sustainable swap will you make next?",
+            "visual_concept": "Warm morning sunlight filtering through a minimalist kitchen filled with earthy green ceramics, natural wood counters, and organic linen cloths.",
+            "design_guidelines": [
+                "Use soft earthy green and warm neutral color palettes (#A8D5BA, #FFF8E7).",
+                "Keep typography clean, minimal, and welcoming.",
+                "Ensure natural lighting with high clarity on sustainable textures."
+            ],
+            "video_script": "Scene 1: Close-up of a French press with reusable organic cotton filters. Narration: Morning routines set the tone for our day. Why not let them honor the planet too? On-screen text: A Greener Morning Ritual.\nScene 2: Pouring fresh coffee into a ceramic mug next to a small potted plant. Narration: Small, mindful adjustments in our kitchen habits create lasting impact for future generations. On-screen text: Mindful Consumption.\nScene 3: A smiling person holding the mug, looking out a sunlit window. Narration: Join our green community and share your favorite habits with us. On-screen text: What sustainable swap will you make next?",
+            "storyboard": [
+                {
+                    "scene_number": 1,
+                    "duration": "0-3s",
+                    "visual": "Close-up of a French press with reusable organic cotton filters on wooden counter.",
+                    "narration": "Morning routines set the tone for our day. Why not let them honor the planet too?",
+                    "on_screen_text": "A Greener Morning Ritual"
+                },
+                {
+                    "scene_number": 2,
+                    "duration": "3-7s",
+                    "visual": "Pouring fresh coffee into a ceramic mug next to a small indoor herb plant.",
+                    "narration": "Small, mindful adjustments in our kitchen habits create lasting impact for future generations.",
+                    "on_screen_text": "Mindful Consumption"
+                },
+                {
+                    "scene_number": 3,
+                    "duration": "7-12s",
+                    "visual": "Person holding ceramic mug, smiling gently toward natural window light.",
+                    "narration": "Join our green community and share your sustainable habits with us.",
+                    "on_screen_text": "What sustainable swap will you make next?"
+                }
+            ],
+            "brand_alignment_reason": "Employs an inspirational, gentle, and action-oriented tone focused on small mindful lifestyle changes without aggressive sales tactics.",
+            "brand_alignment_score": 98.0,
+            "novelty_reason": "Focuses on the sensory and emotional warmth of morning routines rather than technical waste statistics.",
+            "historical_insight": "Leverages Instagram Video format which historically shows high average engagement rates for EcoBloom.",
+            "success_metrics": [
+                "Video completion rate",
+                "Saves and shares",
+                "Comment engagement on sustainable swaps"
+            ],
+            "campaign_id": "CAMP_001",
+            "brand_name": "EcoBloom",
+            "brand_alignment_score_type": "LLM-estimated score",
+            "originality_analysis": {
+                "historical_similarity_percentage": 28.51,
+                "internal_similarity_percentage": 9.52,
+                "maximum_similarity_percentage": 28.51,
+                "originality_score": 71.49,
+                "originality_status": "Low Lexical Similarity",
+                "closest_campaign": "CAMP_005",
+                "historical_references_checked": 103,
+                "historical_matches": [
+                    {
+                        "reference_id": "POST_099",
+                        "source": "Historical Post",
+                        "platform": "LinkedIn",
+                        "caption": "Let's grow a greener future together. Protect the planet for future generations. What sustainable swap will you make next?",
+                        "text_similarity": 0.2851,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.2851,
+                        "classification": "Low Similarity"
+                    },
+                    {
+                        "reference_id": "POST_059",
+                        "source": "Historical Post",
+                        "platform": "LinkedIn",
+                        "caption": "Let's grow a greener future together. Protect the planet for future generations. What sustainable swap will you make next?",
+                        "text_similarity": 0.2851,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.2851,
+                        "classification": "Low Similarity"
+                    },
+                    {
+                        "reference_id": "POST_019",
+                        "source": "Historical Post",
+                        "platform": "LinkedIn",
+                        "caption": "Small steps create big changes. Protect the planet for future generations. What sustainable swap will you make next?",
+                        "text_similarity": 0.2696,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.2696,
+                        "classification": "Low Similarity"
+                    }
+                ],
+                "method": "TF-IDF lexical similarity",
+                "disclaimer": "Low lexical similarity does not prove semantic or creative originality."
+            },
+            "historical_hashtag_recommendations": [
+                {
+                    "hashtag": "#ecobloom",
+                    "recommendation_score": 53.63,
+                    "topic_relevance": 11.14,
+                    "engagement_score": 81.76,
+                    "frequency_score": 100.0,
+                    "average_engagement": 5.57,
+                    "usage_count": 27,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 27 historical posts with 5.57% average engagement."
+                },
+                {
+                    "hashtag": "#savetheplanet",
+                    "recommendation_score": 46.92,
+                    "topic_relevance": 9.83,
+                    "engagement_score": 100.0,
+                    "frequency_score": 37.5,
+                    "average_engagement": 6.24,
+                    "usage_count": 12,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 12 historical posts with 6.24% average engagement."
+                },
+                {
+                    "hashtag": "#consciousliving",
+                    "recommendation_score": 46.17,
+                    "topic_relevance": 11.28,
+                    "engagement_score": 88.84,
+                    "frequency_score": 50.0,
+                    "average_engagement": 5.83,
+                    "usage_count": 15,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 15 historical posts with 5.83% average engagement."
+                },
+                {
+                    "hashtag": "#zerowaste",
+                    "recommendation_score": 43.93,
+                    "topic_relevance": 10.13,
+                    "engagement_score": 83.9,
+                    "frequency_score": 50.0,
+                    "average_engagement": 5.65,
+                    "usage_count": 15,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 15 historical posts with 5.65% average engagement."
+                },
+                {
+                    "hashtag": "#gogreen",
+                    "recommendation_score": 43.74,
+                    "topic_relevance": 11.2,
+                    "engagement_score": 98.67,
+                    "frequency_score": 20.83,
+                    "average_engagement": 6.19,
+                    "usage_count": 8,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 8 historical posts with 6.19% average engagement."
+                }
+            ],
+            "performance_prediction": {
+                "predicted_engagement_rate": 7.18,
+                "recommended_day": "Friday",
+                "recommended_hour": "15:00",
+                "schedule_source": "Historical observed time slot",
+                "historical_schedule_evidence": {
+                    "time_slot": "Friday 15:00",
+                    "average_engagement": 7.33,
+                    "median_engagement": 7.33,
+                    "post_count": 2
+                },
+                "model": "Random Forest Regressor",
+                "disclaimer": "Estimated from historical data. Actual engagement may differ substantially."
+            }
+        },
+        {
+            "campaign_name": "Roots of Resilience",
+            "concept": "An educational breakdown of how natural, plant-based materials replace single-use plastics in everyday household carry items.",
+            "platform": "Facebook",
+            "content_format": "Carousel",
+            "objective": "Increase Brand Awareness and Engagement",
+            "target_audience": "Everyday consumers looking for zero-waste home alternatives",
+            "content_pillar": "Sustainability Education",
+            "caption": "True sustainability begins with understanding the materials we invite into our homes. Natural fibers and earth-friendly elements return to the soil with grace, protecting our planet for future generations. Explore how small material shifts foster conscious living every day.",
+            "hooks": [
+                "Are your daily essentials truly gentle on the earth?",
+                "Uncovering the journey from natural fibers to mindful living."
+            ],
+            "hashtags": [
+                "#EcoBloom",
+                "#ConsciousLiving",
+                "#EarthFriendly"
+            ],
+            "call_to_action": "Save this post for later.",
+            "visual_concept": "A series of clean, minimalist flat lays showcasing unbleached cotton, hemp, and bamboo artifacts set against warm forest green backgrounds.",
+            "design_guidelines": [
+                "Maintain high contrast text on deep forest green (#A9D4B8) and soft cream backdrops.",
+                "Use clean sans-serif typography.",
+                "Incorporate organic leaf iconography."
+            ],
+            "video_script": "",
+            "storyboard": [],
+            "brand_alignment_reason": "Aligns with core values of conscious consumption and sustainability education through gentle, informative imagery.",
+            "brand_alignment_score": 96.0,
+            "novelty_reason": "Uses an educational material breakdown format that empowers consumers with knowledge instead of sales pitches.",
+            "historical_insight": "Facebook Carousel posts historically achieve strong engagement when focusing on home and lifestyle education.",
+            "success_metrics": [
+                "Carousel swipe-through rate",
+                "Saves",
+                "Post reach"
+            ],
+            "campaign_id": "CAMP_002",
+            "brand_name": "EcoBloom",
+            "brand_alignment_score_type": "LLM-estimated score",
+            "originality_analysis": {
+                "historical_similarity_percentage": 11.93,
+                "internal_similarity_percentage": 10.86,
+                "maximum_similarity_percentage": 11.93,
+                "originality_score": 88.07,
+                "originality_status": "Low Lexical Similarity",
+                "closest_campaign": "CAMP_010",
+                "historical_references_checked": 103,
+                "historical_matches": [
+                    {
+                        "reference_id": "POST_079",
+                        "source": "Historical Post",
+                        "platform": "LinkedIn",
+                        "caption": "Make sustainability part of your everyday life. Protect the planet for future generations. Join our green community.",
+                        "text_similarity": 0.1193,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.1193,
+                        "classification": "Low Similarity"
+                    },
+                    {
+                        "reference_id": "POST_039",
+                        "source": "Historical Post",
+                        "platform": "Instagram",
+                        "caption": "A greener tomorrow starts today. Protect the planet for future generations. Join our green community.",
+                        "text_similarity": 0.1181,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.1181,
+                        "classification": "Low Similarity"
+                    },
+                    {
+                        "reference_id": "POST_069",
+                        "source": "Historical Post",
+                        "platform": "Instagram",
+                        "caption": "Together, we can make a difference. Protect the planet for future generations. Tag someone who loves sustainable living.",
+                        "text_similarity": 0.1138,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.1138,
+                        "classification": "Low Similarity"
+                    }
+                ],
+                "method": "TF-IDF lexical similarity",
+                "disclaimer": "Low lexical similarity does not prove semantic or creative originality."
+            },
+            "historical_hashtag_recommendations": [
+                {
+                    "hashtag": "#ecobloom",
+                    "recommendation_score": 50.3,
+                    "topic_relevance": 5.89,
+                    "engagement_score": 79.01,
+                    "frequency_score": 100.0,
+                    "average_engagement": 5.94,
+                    "usage_count": 22,
+                    "platforms": [
+                        "Facebook"
+                    ],
+                    "reason": "Used in 22 historical posts with 5.94% average engagement."
+                },
+                {
+                    "hashtag": "#greenlifestyle",
+                    "recommendation_score": 45.06,
+                    "topic_relevance": 4.58,
+                    "engagement_score": 100.0,
+                    "frequency_score": 40.0,
+                    "average_engagement": 6.55,
+                    "usage_count": 10,
+                    "platforms": [
+                        "Facebook"
+                    ],
+                    "reason": "Used in 10 historical posts with 6.55% average engagement."
+                },
+                {
+                    "hashtag": "#savetheplanet",
+                    "recommendation_score": 44.66,
+                    "topic_relevance": 4.38,
+                    "engagement_score": 93.39,
+                    "frequency_score": 50.0,
+                    "average_engagement": 6.36,
+                    "usage_count": 12,
+                    "platforms": [
+                        "Facebook"
+                    ],
+                    "reason": "Used in 12 historical posts with 6.36% average engagement."
+                },
+                {
+                    "hashtag": "#sustainableliving",
+                    "recommendation_score": 43.08,
+                    "topic_relevance": 4.97,
+                    "engagement_score": 93.83,
+                    "frequency_score": 40.0,
+                    "average_engagement": 6.37,
+                    "usage_count": 10,
+                    "platforms": [
+                        "Facebook"
+                    ],
+                    "reason": "Used in 10 historical posts with 6.37% average engagement."
+                },
+                {
+                    "hashtag": "#earthfriendly",
+                    "recommendation_score": 40.65,
+                    "topic_relevance": 5.67,
+                    "engagement_score": 86.0,
+                    "frequency_score": 40.0,
+                    "average_engagement": 6.15,
+                    "usage_count": 10,
+                    "platforms": [
+                        "Facebook"
+                    ],
+                    "reason": "Used in 10 historical posts with 6.15% average engagement."
+                }
+            ],
+            "performance_prediction": {
+                "predicted_engagement_rate": 5.9,
+                "recommended_day": "Wednesday",
+                "recommended_hour": "12:00",
+                "schedule_source": "Historical observed time slot",
+                "historical_schedule_evidence": {
+                    "time_slot": "Wednesday 12:00",
+                    "average_engagement": 8.0,
+                    "median_engagement": 8.0,
+                    "post_count": 2
+                },
+                "model": "Random Forest Regressor",
+                "disclaimer": "Estimated from historical data. Actual engagement may differ substantially."
+            }
+        },
+        {
+            "campaign_name": "Mindful Workspace Blueprint",
+            "concept": "Optimizing professional workspaces with zero-waste stationery, recycled materials, and green habits for remote and corporate professionals.",
+            "platform": "LinkedIn",
+            "content_format": "Image",
+            "objective": "Increase Brand Awareness and Engagement",
+            "target_audience": "Conscious professionals and workplace sustainability advocates",
+            "content_pillar": "Eco-friendly Lifestyle & Habits",
+            "caption": "Sustainability doesn't stop at our front door—it follows us into our workspaces. Cultivating a greener professional environment nurtures both our focus and our planet. What sustainable habit do you practice at your desk today?",
+            "hooks": [
+                "How green is your professional workday?",
+                "Building eco-friendly habits into your daily career routine."
+            ],
+            "hashtags": [
+                "#EcoBloom",
+                "#SustainableLiving",
+                "#GoGreen"
+            ],
+            "call_to_action": "Share your sustainable habits with us.",
+            "visual_concept": "An uncluttered wooden desk featuring a potted succulent, a refillable glass water bottle, and seed-paper notebooks under soft ambient light.",
+            "design_guidelines": [
+                "Keep layouts clean, professional, and minimal.",
+                "Use earthy green and pale yellow neutral tones.",
+                "Incorporate crisp, readable typography suitable for professional feeds."
+            ],
+            "video_script": "",
+            "storyboard": [],
+            "brand_alignment_reason": "Adapts core messaging to professional contexts while preserving an encouraging and mindful community tone.",
+            "brand_alignment_score": 95.0,
+            "novelty_reason": "Brings sustainable lifestyle habits directly into the professional sphere, expanding audience reach on LinkedIn.",
+            "historical_insight": "LinkedIn image posts during midday hours perform well for professional community engagement.",
+            "success_metrics": [
+                "Comments and professional discussions",
+                "Profile visits",
+                "Impressions"
+            ],
+            "campaign_id": "CAMP_003",
+            "brand_name": "EcoBloom",
+            "brand_alignment_score_type": "LLM-estimated score",
+            "originality_analysis": {
+                "historical_similarity_percentage": 8.01,
+                "internal_similarity_percentage": 7.9,
+                "maximum_similarity_percentage": 8.01,
+                "originality_score": 91.99,
+                "originality_status": "Low Lexical Similarity",
+                "closest_campaign": "CAMP_007",
+                "historical_references_checked": 103,
+                "historical_matches": [
+                    {
+                        "reference_id": "GEN_2",
+                        "source": "Generated Content",
+                        "platform": "Instagram",
+                        "caption": "Living a more conscious life doesn't require perfection—it’s simply about planting small seeds of mindful habit every single day. 🌿\n\nWhen we embrace sustainable choices, we are gently caring for our planet and protecting the future generations who will inherit this beautiful earth. You don't have to change everything overnight. Even the tiniest shift toward zero waste makes a meaningful difference in our collective home.\n\nWhat sustainable swap will you make next?",
+                        "text_similarity": 0.0801,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.0801,
+                        "classification": "Low Similarity"
+                    },
+                    {
+                        "reference_id": "GEN_3",
+                        "source": "Generated Content",
+                        "platform": "Instagram",
+                        "caption": "Living a conscious, sustainable lifestyle doesn't have to feel overwhelming. 🌿 Sometimes, the most meaningful steps toward protecting our planet are the quiet, everyday habits we choose to adopt. \n\nWe don't need a handful of people doing zero waste perfectly; we need all of us doing it imperfectly, together. 🌱✨\n\nWhat sustainable swap will you make next?",
+                        "text_similarity": 0.0676,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.0676,
+                        "classification": "Low Similarity"
+                    },
+                    {
+                        "reference_id": "POST_001",
+                        "source": "Historical Post",
+                        "platform": "LinkedIn",
+                        "caption": "A greener tomorrow starts today. Stay hydrated and reduce plastic waste. What sustainable swap will you make next?",
+                        "text_similarity": 0.0668,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.0668,
+                        "classification": "Low Similarity"
+                    }
+                ],
+                "method": "TF-IDF lexical similarity",
+                "disclaimer": "Low lexical similarity does not prove semantic or creative originality."
+            },
+            "historical_hashtag_recommendations": [
+                {
+                    "hashtag": "#ecobloom",
+                    "recommendation_score": 47.71,
+                    "topic_relevance": 4.22,
+                    "engagement_score": 73.76,
+                    "frequency_score": 100.0,
+                    "average_engagement": 5.02,
+                    "usage_count": 41,
+                    "platforms": [
+                        "LinkedIn"
+                    ],
+                    "reason": "Used in 41 historical posts with 5.02% average engagement."
+                },
+                {
+                    "hashtag": "#zerowaste",
+                    "recommendation_score": 42.26,
+                    "topic_relevance": 3.79,
+                    "engagement_score": 100.0,
+                    "frequency_score": 27.78,
+                    "average_engagement": 5.81,
+                    "usage_count": 15,
+                    "platforms": [
+                        "LinkedIn"
+                    ],
+                    "reason": "Used in 15 historical posts with 5.81% average engagement."
+                },
+                {
+                    "hashtag": "#gogreen",
+                    "recommendation_score": 41.0,
+                    "topic_relevance": 4.57,
+                    "engagement_score": 77.94,
+                    "frequency_score": 58.33,
+                    "average_engagement": 5.15,
+                    "usage_count": 26,
+                    "platforms": [
+                        "LinkedIn"
+                    ],
+                    "reason": "Used in 26 historical posts with 5.15% average engagement."
+                },
+                {
+                    "hashtag": "#consciousliving",
+                    "recommendation_score": 38.53,
+                    "topic_relevance": 4.54,
+                    "engagement_score": 80.44,
+                    "frequency_score": 41.67,
+                    "average_engagement": 5.22,
+                    "usage_count": 20,
+                    "platforms": [
+                        "LinkedIn"
+                    ],
+                    "reason": "Used in 20 historical posts with 5.22% average engagement."
+                },
+                {
+                    "hashtag": "#savetheplanet",
+                    "recommendation_score": 38.23,
+                    "topic_relevance": 4.6,
+                    "engagement_score": 77.93,
+                    "frequency_score": 44.44,
+                    "average_engagement": 5.15,
+                    "usage_count": 21,
+                    "platforms": [
+                        "LinkedIn"
+                    ],
+                    "reason": "Used in 21 historical posts with 5.15% average engagement."
+                }
+            ],
+            "performance_prediction": {
+                "predicted_engagement_rate": 4.64,
+                "recommended_day": "Wednesday",
+                "recommended_hour": "08:00",
+                "schedule_source": "Historical observed time slot",
+                "historical_schedule_evidence": {
+                    "time_slot": "Wednesday 08:00",
+                    "average_engagement": 6.73,
+                    "median_engagement": 6.73,
+                    "post_count": 2
+                },
+                "model": "Random Forest Regressor",
+                "disclaimer": "Estimated from historical data. Actual engagement may differ substantially."
+            }
+        },
+        {
+            "campaign_name": "The Zero-Waste Pantry Path",
+            "concept": "A step-by-step video guide showing how to transition pantry storage from single-use plastics to refillable glass and organic cotton containers.",
+            "platform": "Instagram",
+            "content_format": "Video",
+            "objective": "Increase Brand Awareness and Engagement",
+            "target_audience": "Home cooks and zero-waste practitioners",
+            "content_pillar": "Eco-friendly Lifestyle & Habits",
+            "caption": "Our kitchens hold incredible potential for positive environmental impact. Transitioning to bulk bins and glass jars is a gentle, rewarding step toward zero-waste living. Join our green community and discover how small kitchen changes cultivate a healthier home.",
+            "hooks": [
+                "Ready to transform your pantry into a zero-waste sanctuary?",
+                "Simplify your kitchen storage with these gentle eco-friendly swaps."
+            ],
+            "hashtags": [
+                "#EcoBloom",
+                "#ZeroWaste",
+                "#GreenLifestyle"
+            ],
+            "call_to_action": "Join our green community.",
+            "visual_concept": "A bright, organized pantry showcasing rows of glass jars filled with grains and pulses, labeled with handwritten paper tags.",
+            "design_guidelines": [
+                "Vertical 9:16 aspect ratio optimized for mobile viewing.",
+                "Warm, natural lighting highlighting glass textures and wooden shelving.",
+                "Calming acoustic background music."
+            ],
+            "video_script": "Scene 1: Wide shot of a pantry makeover starting with glass jars. Narration: Creating a zero-waste kitchen is a journey of small, beautiful steps. On-screen text: Pantry Refinement.\nScene 2: Pouring dry goods from paper bags into glass containers. Narration: Choosing bulk stores and reusable containers reduces unnecessary packaging waste. On-screen text: Conscious Choices.\nScene 3: Final pan of the organized, peaceful pantry shelf. Narration: Join our green community and share your journey with us. On-screen text: Join our green community.",
+            "storyboard": [
+                {
+                    "scene_number": 1,
+                    "duration": "0-3s",
+                    "visual": "Wide shot of glass jars arranged neatly on wooden kitchen shelves.",
+                    "narration": "Creating a zero-waste kitchen is a journey of small, beautiful steps.",
+                    "on_screen_text": "Pantry Refinement"
+                },
+                {
+                    "scene_number": 2,
+                    "duration": "3-8s",
+                    "visual": "Hands pouring oats from a paper bag into a clear glass jar.",
+                    "narration": "Choosing bulk stores and reusable containers reduces unnecessary packaging waste.",
+                    "on_screen_text": "Conscious Choices"
+                },
+                {
+                    "scene_number": 3,
+                    "duration": "8-12s",
+                    "visual": "Close-up of handwritten paper label on a jar with a tiny green leaf resting beside it.",
+                    "narration": "Join our green community and share your journey with us.",
+                    "on_screen_text": "Join our green community"
+                }
+            ],
+            "brand_alignment_reason": "Directly supports zero-waste goals using warm visual cues and collaborative community prompts.",
+            "brand_alignment_score": 97.0,
+            "novelty_reason": "Visualizes the aesthetic satisfaction of kitchen organization paired with ecological mindfulness.",
+            "historical_insight": "Instagram video content consistently captures higher median engagement for EcoBloom.",
+            "success_metrics": [
+                "Shares",
+                "Follower growth",
+                "Saves"
+            ],
+            "campaign_id": "CAMP_004",
+            "brand_name": "EcoBloom",
+            "brand_alignment_score_type": "LLM-estimated score",
+            "originality_analysis": {
+                "historical_similarity_percentage": 17.86,
+                "internal_similarity_percentage": 7.7,
+                "maximum_similarity_percentage": 17.86,
+                "originality_score": 82.14,
+                "originality_status": "Low Lexical Similarity",
+                "closest_campaign": "CAMP_009",
+                "historical_references_checked": 103,
+                "historical_matches": [
+                    {
+                        "reference_id": "POST_047",
+                        "source": "Historical Post",
+                        "platform": "LinkedIn",
+                        "caption": "Sustainable living can be simple. Take one small step towards zero waste. Join our green community.",
+                        "text_similarity": 0.1786,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.1786,
+                        "classification": "Low Similarity"
+                    },
+                    {
+                        "reference_id": "POST_027",
+                        "source": "Historical Post",
+                        "platform": "Facebook",
+                        "caption": "Simple choices can create lasting impact. Take one small step towards zero waste. Join our green community.",
+                        "text_similarity": 0.1767,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.1767,
+                        "classification": "Low Similarity"
+                    },
+                    {
+                        "reference_id": "POST_097",
+                        "source": "Historical Post",
+                        "platform": "Instagram",
+                        "caption": "Let's grow a greener future together. Take one small step towards zero waste. Join our green community.",
+                        "text_similarity": 0.1681,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.1681,
+                        "classification": "Low Similarity"
+                    }
+                ],
+                "method": "TF-IDF lexical similarity",
+                "disclaimer": "Low lexical similarity does not prove semantic or creative originality."
+            },
+            "historical_hashtag_recommendations": [
+                {
+                    "hashtag": "#ecobloom",
+                    "recommendation_score": 51.67,
+                    "topic_relevance": 6.79,
+                    "engagement_score": 81.76,
+                    "frequency_score": 100.0,
+                    "average_engagement": 5.57,
+                    "usage_count": 27,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 27 historical posts with 5.57% average engagement."
+                },
+                {
+                    "hashtag": "#consciousliving",
+                    "recommendation_score": 43.72,
+                    "topic_relevance": 5.84,
+                    "engagement_score": 88.84,
+                    "frequency_score": 50.0,
+                    "average_engagement": 5.83,
+                    "usage_count": 15,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 15 historical posts with 5.83% average engagement."
+                },
+                {
+                    "hashtag": "#savetheplanet",
+                    "recommendation_score": 43.6,
+                    "topic_relevance": 2.45,
+                    "engagement_score": 100.0,
+                    "frequency_score": 37.5,
+                    "average_engagement": 6.24,
+                    "usage_count": 12,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 12 historical posts with 6.24% average engagement."
+                },
+                {
+                    "hashtag": "#zerowaste",
+                    "recommendation_score": 42.66,
+                    "topic_relevance": 7.33,
+                    "engagement_score": 83.9,
+                    "frequency_score": 50.0,
+                    "average_engagement": 5.65,
+                    "usage_count": 15,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 15 historical posts with 5.65% average engagement."
+                },
+                {
+                    "hashtag": "#gogreen",
+                    "recommendation_score": 41.25,
+                    "topic_relevance": 5.66,
+                    "engagement_score": 98.67,
+                    "frequency_score": 20.83,
+                    "average_engagement": 6.19,
+                    "usage_count": 8,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 8 historical posts with 6.19% average engagement."
+                }
+            ],
+            "performance_prediction": {
+                "predicted_engagement_rate": 7.18,
+                "recommended_day": "Friday",
+                "recommended_hour": "15:00",
+                "schedule_source": "Historical observed time slot",
+                "historical_schedule_evidence": {
+                    "time_slot": "Friday 15:00",
+                    "average_engagement": 7.33,
+                    "median_engagement": 7.33,
+                    "post_count": 2
+                },
+                "model": "Random Forest Regressor",
+                "disclaimer": "Estimated from historical data. Actual engagement may differ substantially."
+            }
+        },
+        {
+            "campaign_name": "Echoes of the Earth",
+            "concept": "A reflective carousel highlighting the interconnectedness of daily human habits and forest preservation for future generations.",
+            "platform": "Facebook",
+            "content_format": "Carousel",
+            "objective": "Increase Brand Awareness and Engagement",
+            "target_audience": "Environmentally conscious families and community members",
+            "content_pillar": "Sustainability Education",
+            "caption": "Every mindful choice echoes through the natural world. When we tread lightly and embrace greener habits, we safeguard thriving ecosystems for future generations. What is one way you connect with nature this week?",
+            "hooks": [
+                "How do our daily habits ripple across the natural world?",
+                "Protecting our planet starts with mindful daily awareness."
+            ],
+            "hashtags": [
+                "#EcoBloom",
+                "#SaveThePlanet",
+                "#EarthFriendly"
+            ],
+            "call_to_action": "What sustainable swap will you make next?",
+            "visual_concept": "Soft-focus photography of dew-kissed fern leaves transitioning into clean graphic slides with inspiring typography.",
+            "design_guidelines": [
+                "Consistent earthy green (#A8D5BA) and warm neutral (#FFF8E7) tones across all cards.",
+                "Serif heading fonts paired with clean body text.",
+                "Ample whitespace for a peaceful visual flow."
+            ],
+            "video_script": "",
+            "storyboard": [],
+            "brand_alignment_reason": "Deeply resonant with core brand values of environmental protection and thoughtful reflection.",
+            "brand_alignment_score": 94.0,
+            "novelty_reason": "Combines poetic nature imagery with grounding ecological insights.",
+            "historical_insight": "Facebook carousels perform strongly when blending educational messaging with emotional resonance.",
+            "success_metrics": [
+                "Carousel completion rate",
+                "Reactions",
+                "Comments"
+            ],
+            "campaign_id": "CAMP_005",
+            "brand_name": "EcoBloom",
+            "brand_alignment_score_type": "LLM-estimated score",
+            "originality_analysis": {
+                "historical_similarity_percentage": 13.99,
+                "internal_similarity_percentage": 9.52,
+                "maximum_similarity_percentage": 13.99,
+                "originality_score": 86.01,
+                "originality_status": "Low Lexical Similarity",
+                "closest_campaign": "CAMP_001",
+                "historical_references_checked": 103,
+                "historical_matches": [
+                    {
+                        "reference_id": "POST_099",
+                        "source": "Historical Post",
+                        "platform": "LinkedIn",
+                        "caption": "Let's grow a greener future together. Protect the planet for future generations. What sustainable swap will you make next?",
+                        "text_similarity": 0.1399,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.1399,
+                        "classification": "Low Similarity"
+                    },
+                    {
+                        "reference_id": "POST_059",
+                        "source": "Historical Post",
+                        "platform": "LinkedIn",
+                        "caption": "Let's grow a greener future together. Protect the planet for future generations. What sustainable swap will you make next?",
+                        "text_similarity": 0.1399,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.1399,
+                        "classification": "Low Similarity"
+                    },
+                    {
+                        "reference_id": "POST_019",
+                        "source": "Historical Post",
+                        "platform": "LinkedIn",
+                        "caption": "Small steps create big changes. Protect the planet for future generations. What sustainable swap will you make next?",
+                        "text_similarity": 0.1251,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.1251,
+                        "classification": "Low Similarity"
+                    }
+                ],
+                "method": "TF-IDF lexical similarity",
+                "disclaimer": "Low lexical similarity does not prove semantic or creative originality."
+            },
+            "historical_hashtag_recommendations": [
+                {
+                    "hashtag": "#ecobloom",
+                    "recommendation_score": 50.19,
+                    "topic_relevance": 5.64,
+                    "engagement_score": 79.01,
+                    "frequency_score": 100.0,
+                    "average_engagement": 5.94,
+                    "usage_count": 22,
+                    "platforms": [
+                        "Facebook"
+                    ],
+                    "reason": "Used in 22 historical posts with 5.94% average engagement."
+                },
+                {
+                    "hashtag": "#greenlifestyle",
+                    "recommendation_score": 44.3,
+                    "topic_relevance": 2.88,
+                    "engagement_score": 100.0,
+                    "frequency_score": 40.0,
+                    "average_engagement": 6.55,
+                    "usage_count": 10,
+                    "platforms": [
+                        "Facebook"
+                    ],
+                    "reason": "Used in 10 historical posts with 6.55% average engagement."
+                },
+                {
+                    "hashtag": "#savetheplanet",
+                    "recommendation_score": 44.12,
+                    "topic_relevance": 3.18,
+                    "engagement_score": 93.39,
+                    "frequency_score": 50.0,
+                    "average_engagement": 6.36,
+                    "usage_count": 12,
+                    "platforms": [
+                        "Facebook"
+                    ],
+                    "reason": "Used in 12 historical posts with 6.36% average engagement."
+                },
+                {
+                    "hashtag": "#sustainableliving",
+                    "recommendation_score": 42.44,
+                    "topic_relevance": 3.56,
+                    "engagement_score": 93.83,
+                    "frequency_score": 40.0,
+                    "average_engagement": 6.37,
+                    "usage_count": 10,
+                    "platforms": [
+                        "Facebook"
+                    ],
+                    "reason": "Used in 10 historical posts with 6.37% average engagement."
+                },
+                {
+                    "hashtag": "#earthfriendly",
+                    "recommendation_score": 41.22,
+                    "topic_relevance": 6.93,
+                    "engagement_score": 86.0,
+                    "frequency_score": 40.0,
+                    "average_engagement": 6.15,
+                    "usage_count": 10,
+                    "platforms": [
+                        "Facebook"
+                    ],
+                    "reason": "Used in 10 historical posts with 6.15% average engagement."
+                }
+            ],
+            "performance_prediction": {
+                "predicted_engagement_rate": 5.9,
+                "recommended_day": "Wednesday",
+                "recommended_hour": "12:00",
+                "schedule_source": "Historical observed time slot",
+                "historical_schedule_evidence": {
+                    "time_slot": "Wednesday 12:00",
+                    "average_engagement": 8.0,
+                    "median_engagement": 8.0,
+                    "post_count": 2
+                },
+                "model": "Random Forest Regressor",
+                "disclaimer": "Estimated from historical data. Actual engagement may differ substantially."
+            }
+        },
+        {
+            "campaign_name": "Conscious Wardrobe Care",
+            "concept": "An educational video demonstrating mindful clothing care—such as air drying, natural washing, and garment mending—to extend apparel lifecycles.",
+            "platform": "Instagram",
+            "content_format": "Video",
+            "objective": "Increase Brand Awareness and Engagement",
+            "target_audience": "Sustainable fashion enthusiasts and conscious consumers",
+            "content_pillar": "Conscious Consumption",
+            "caption": "True conscious fashion extends beyond purchasing choices—it lives in how we care for what we already own. Simple maintenance habits keep garments vibrant and out of landfills. Explore more conscious choices with us.",
+            "hooks": [
+                "Give your favorite garments a longer, greener life.",
+                "Three mindful clothing care habits for a sustainable wardrobe."
+            ],
+            "hashtags": [
+                "#EcoBloom",
+                "#ConsciousLiving",
+                "#GreenLifestyle"
+            ],
+            "call_to_action": "Explore more conscious choices.",
+            "visual_concept": "A sunlit room with linen garments hanging gently on wooden hangers next to a woven laundry basket.",
+            "design_guidelines": [
+                "Warm, inviting color grading with natural tones.",
+                "Clear, gentle on-screen text for instructional steps.",
+                "Calm acoustic instrumentals."
+            ],
+            "video_script": "Scene 1: Folding an organic cotton shirt on a clean wooden table. Narration: Caring for our clothes is an act of gratitude toward our planet. On-screen text: Mindful Wardrobe Care.\nScene 2: Air-drying garments outdoors in a gentle breeze. Narration: Natural drying preserves fabric fibers and reduces energy use. On-screen text: Gentle Habits.\nScene 3: Close-up of a neat row of garments in a neutral-toned wardrobe. Narration: Explore more conscious choices with our community. On-screen text: Explore more conscious choices.",
+            "storyboard": [
+                {
+                    "scene_number": 1,
+                    "duration": "0-3s",
+                    "visual": "Folding an organic cotton garment on a wooden tabletop.",
+                    "narration": "Caring for our clothes is an act of gratitude toward our planet.",
+                    "on_screen_text": "Mindful Wardrobe Care"
+                },
+                {
+                    "scene_number": 2,
+                    "duration": "3-7s",
+                    "visual": "Garments hanging outdoors gently swaying in the breeze.",
+                    "narration": "Natural drying preserves fabric fibers and reduces energy use.",
+                    "on_screen_text": "Gentle Habits"
+                },
+                {
+                    "scene_number": 3,
+                    "duration": "7-11s",
+                    "visual": "Neat closet interior showcasing neutral organic fabrics.",
+                    "narration": "Explore more conscious choices with our community.",
+                    "on_screen_text": "Explore more conscious choices"
+                }
+            ],
+            "brand_alignment_reason": "Encourages sustainable lifestyle habits through positive reinforcement and practical care tips.",
+            "brand_alignment_score": 99.0,
+            "novelty_reason": "Shifts the sustainable fashion conversation from buying new eco-products to preserving existing wardrobes.",
+            "historical_insight": "High engagement historical posts on Instagram frequently featured conscious lifestyle habits and wardrobe care.",
+            "success_metrics": [
+                "Saves",
+                "Video views",
+                "Shares"
+            ],
+            "campaign_id": "CAMP_006",
+            "brand_name": "EcoBloom",
+            "brand_alignment_score_type": "LLM-estimated score",
+            "originality_analysis": {
+                "historical_similarity_percentage": 19.66,
+                "internal_similarity_percentage": 8.5,
+                "maximum_similarity_percentage": 19.66,
+                "originality_score": 80.34,
+                "originality_status": "Low Lexical Similarity",
+                "closest_campaign": "CAMP_002",
+                "historical_references_checked": 103,
+                "historical_matches": [
+                    {
+                        "reference_id": "POST_098",
+                        "source": "Historical Post",
+                        "platform": "Instagram",
+                        "caption": "Simple choices can create lasting impact. Choose conscious fashion every day. Explore more conscious choices.",
+                        "text_similarity": 0.1966,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.1966,
+                        "classification": "Low Similarity"
+                    },
+                    {
+                        "reference_id": "POST_068",
+                        "source": "Historical Post",
+                        "platform": "Instagram",
+                        "caption": "Choose better for yourself and the planet. Choose conscious fashion every day. Explore more conscious choices.",
+                        "text_similarity": 0.1815,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.1815,
+                        "classification": "Low Similarity"
+                    },
+                    {
+                        "reference_id": "POST_044",
+                        "source": "Historical Post",
+                        "platform": "Instagram",
+                        "caption": "Choose better for yourself and the planet. Care for your skin and the planet. Explore more conscious choices.",
+                        "text_similarity": 0.1691,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.1691,
+                        "classification": "Low Similarity"
+                    }
+                ],
+                "method": "TF-IDF lexical similarity",
+                "disclaimer": "Low lexical similarity does not prove semantic or creative originality."
+            },
+            "historical_hashtag_recommendations": [
+                {
+                    "hashtag": "#ecobloom",
+                    "recommendation_score": 51.7,
+                    "topic_relevance": 6.84,
+                    "engagement_score": 81.76,
+                    "frequency_score": 100.0,
+                    "average_engagement": 5.57,
+                    "usage_count": 27,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 27 historical posts with 5.57% average engagement."
+                },
+                {
+                    "hashtag": "#savetheplanet",
+                    "recommendation_score": 45.73,
+                    "topic_relevance": 7.19,
+                    "engagement_score": 100.0,
+                    "frequency_score": 37.5,
+                    "average_engagement": 6.24,
+                    "usage_count": 12,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 12 historical posts with 6.24% average engagement."
+                },
+                {
+                    "hashtag": "#consciousliving",
+                    "recommendation_score": 44.35,
+                    "topic_relevance": 7.23,
+                    "engagement_score": 88.84,
+                    "frequency_score": 50.0,
+                    "average_engagement": 5.83,
+                    "usage_count": 15,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 15 historical posts with 5.83% average engagement."
+                },
+                {
+                    "hashtag": "#zerowaste",
+                    "recommendation_score": 42.07,
+                    "topic_relevance": 6.01,
+                    "engagement_score": 83.9,
+                    "frequency_score": 50.0,
+                    "average_engagement": 5.65,
+                    "usage_count": 15,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 15 historical posts with 5.65% average engagement."
+                },
+                {
+                    "hashtag": "#gogreen",
+                    "recommendation_score": 40.47,
+                    "topic_relevance": 3.94,
+                    "engagement_score": 98.67,
+                    "frequency_score": 20.83,
+                    "average_engagement": 6.19,
+                    "usage_count": 8,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 8 historical posts with 6.19% average engagement."
+                }
+            ],
+            "performance_prediction": {
+                "predicted_engagement_rate": 7.18,
+                "recommended_day": "Friday",
+                "recommended_hour": "15:00",
+                "schedule_source": "Historical observed time slot",
+                "historical_schedule_evidence": {
+                    "time_slot": "Friday 15:00",
+                    "average_engagement": 7.33,
+                    "median_engagement": 7.33,
+                    "post_count": 2
+                },
+                "model": "Random Forest Regressor",
+                "disclaimer": "Estimated from historical data. Actual engagement may differ substantially."
+            }
+        },
+        {
+            "campaign_name": "The Green Habit Circle",
+            "concept": "A community-driven LinkedIn initiative encouraging professionals to share one small green habit they practice during their daily routine.",
+            "platform": "LinkedIn",
+            "content_format": "Image",
+            "objective": "Increase Brand Awareness and Engagement",
+            "target_audience": "Conscious professionals and workplace community builders",
+            "content_pillar": "Community Building",
+            "caption": "Real change ripples outward when we share our everyday sustainable habits with one another. Whether it is a digital declutter or a reusable desk cup, every action counts. Tag someone who inspires your green journey today.",
+            "hooks": [
+                "What small green habit brightens your workday?",
+                "Building community-driven green habits together."
+            ],
+            "hashtags": [
+                "#EcoBloom",
+                "#SustainableLiving",
+                "#GoGreen"
+            ],
+            "call_to_action": "Tag someone who loves sustainable living.",
+            "visual_concept": "A clean, inspirational graphic featuring community quotes set against a textured pale green background with botanical leaf illustrations.",
+            "design_guidelines": [
+                "Professional yet warm aesthetic.",
+                "High readability with dark green text on pale yellow-green backgrounds.",
+                "Minimalist layout."
+            ],
+            "video_script": "",
+            "storyboard": [],
+            "brand_alignment_reason": "Fosters community empowerment and collaborative green habits in alignment with brand values.",
+            "brand_alignment_score": 96.0,
+            "novelty_reason": "Leverages peer-to-peer inspiration within professional networks.",
+            "historical_insight": "LinkedIn image posts with community tagging prompts show reliable engagement rates.",
+            "success_metrics": [
+                "Comments",
+                "Tags",
+                "Network reach"
+            ],
+            "campaign_id": "CAMP_007",
+            "brand_name": "EcoBloom",
+            "brand_alignment_score_type": "LLM-estimated score",
+            "originality_analysis": {
+                "historical_similarity_percentage": 11.75,
+                "internal_similarity_percentage": 7.9,
+                "maximum_similarity_percentage": 11.75,
+                "originality_score": 88.25,
+                "originality_status": "Low Lexical Similarity",
+                "closest_campaign": "CAMP_003",
+                "historical_references_checked": 103,
+                "historical_matches": [
+                    {
+                        "reference_id": "GEN_1",
+                        "source": "Generated Content",
+                        "platform": "Instagram",
+                        "caption": "Starting a more sustainable journey doesn't mean you have to change everything overnight. 🌱 In fact, the most meaningful steps are often the smallest ones we take consistently for our planet and future generations.\n\nWhether it is bringing your own reusable cup to your morning coffee run or simply pausing to consider a more mindful purchase, every conscious choice adds up to a greener tomorrow.\n\nWe would love to know: What sustainable swap will you make next?",
+                        "text_similarity": 0.1175,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.1175,
+                        "classification": "Low Similarity"
+                    },
+                    {
+                        "reference_id": "POST_013",
+                        "source": "Historical Post",
+                        "platform": "LinkedIn",
+                        "caption": "Together, we can make a difference. Carry your essentials sustainably. Share your sustainable habits with us.",
+                        "text_similarity": 0.1116,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.1116,
+                        "classification": "Low Similarity"
+                    },
+                    {
+                        "reference_id": "POST_038",
+                        "source": "Historical Post",
+                        "platform": "LinkedIn",
+                        "caption": "Together, we can make a difference. Choose conscious fashion every day. Tag someone who loves sustainable living.",
+                        "text_similarity": 0.1088,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.1088,
+                        "classification": "Low Similarity"
+                    }
+                ],
+                "method": "TF-IDF lexical similarity",
+                "disclaimer": "Low lexical similarity does not prove semantic or creative originality."
+            },
+            "historical_hashtag_recommendations": [
+                {
+                    "hashtag": "#ecobloom",
+                    "recommendation_score": 48.72,
+                    "topic_relevance": 6.46,
+                    "engagement_score": 73.76,
+                    "frequency_score": 100.0,
+                    "average_engagement": 5.02,
+                    "usage_count": 41,
+                    "platforms": [
+                        "LinkedIn"
+                    ],
+                    "reason": "Used in 41 historical posts with 5.02% average engagement."
+                },
+                {
+                    "hashtag": "#zerowaste",
+                    "recommendation_score": 43.18,
+                    "topic_relevance": 5.83,
+                    "engagement_score": 100.0,
+                    "frequency_score": 27.78,
+                    "average_engagement": 5.81,
+                    "usage_count": 15,
+                    "platforms": [
+                        "LinkedIn"
+                    ],
+                    "reason": "Used in 15 historical posts with 5.81% average engagement."
+                },
+                {
+                    "hashtag": "#gogreen",
+                    "recommendation_score": 41.97,
+                    "topic_relevance": 6.73,
+                    "engagement_score": 77.94,
+                    "frequency_score": 58.33,
+                    "average_engagement": 5.15,
+                    "usage_count": 26,
+                    "platforms": [
+                        "LinkedIn"
+                    ],
+                    "reason": "Used in 26 historical posts with 5.15% average engagement."
+                },
+                {
+                    "hashtag": "#consciousliving",
+                    "recommendation_score": 39.09,
+                    "topic_relevance": 5.78,
+                    "engagement_score": 80.44,
+                    "frequency_score": 41.67,
+                    "average_engagement": 5.22,
+                    "usage_count": 20,
+                    "platforms": [
+                        "LinkedIn"
+                    ],
+                    "reason": "Used in 20 historical posts with 5.22% average engagement."
+                },
+                {
+                    "hashtag": "#savetheplanet",
+                    "recommendation_score": 38.62,
+                    "topic_relevance": 5.46,
+                    "engagement_score": 77.93,
+                    "frequency_score": 44.44,
+                    "average_engagement": 5.15,
+                    "usage_count": 21,
+                    "platforms": [
+                        "LinkedIn"
+                    ],
+                    "reason": "Used in 21 historical posts with 5.15% average engagement."
+                }
+            ],
+            "performance_prediction": {
+                "predicted_engagement_rate": 4.64,
+                "recommended_day": "Wednesday",
+                "recommended_hour": "08:00",
+                "schedule_source": "Historical observed time slot",
+                "historical_schedule_evidence": {
+                    "time_slot": "Wednesday 08:00",
+                    "average_engagement": 6.73,
+                    "median_engagement": 6.73,
+                    "post_count": 2
+                },
+                "model": "Random Forest Regressor",
+                "disclaimer": "Estimated from historical data. Actual engagement may differ substantially."
+            }
+        },
+        {
+            "campaign_name": "Botanical Bath & Body Refinement",
+            "concept": "A video spotlight on transitioning to solid soap bars and natural ingredients for personal care routines.",
+            "platform": "Facebook",
+            "content_format": "Video",
+            "objective": "Increase Brand Awareness and Engagement",
+            "target_audience": "Self-care enthusiasts and zero-waste beginners",
+            "content_pillar": "Eco-friendly Lifestyle & Habits",
+            "caption": "Nurturing our skin and protecting the planet go hand in hand. Discover the power of natural ingredients in your daily self-care rituals, free from unnecessary packaging. Start your eco-friendly journey today.",
+            "hooks": [
+                "Transform your daily bath routine into a zero-waste ritual.",
+                "Discover the gentle power of natural ingredients for your skin."
+            ],
+            "hashtags": [
+                "#EcoBloom",
+                "#EcoProducts",
+                "#EarthFriendly"
+            ],
+            "call_to_action": "Start your eco-friendly journey today.",
+            "visual_concept": "A serene bathroom setting with natural soap bars resting on wooden slate tiles beside fresh eucalyptus sprigs.",
+            "design_guidelines": [
+                "Calming, natural color palette dominated by forest greens and warm stone neutrals.",
+                "Smooth transitions and soft lighting.",
+                "Clear, elegant typography."
+            ],
+            "video_script": "Scene 1: Close-up of botanical soap bars on wooden slate. Narration: Care for your skin and the planet with natural ingredients. On-screen text: Botanical Care.\nScene 2: Water gently splashing over lathering natural soap. Narration: Eliminating plastic bottles is a gentle step toward zero waste. On-screen text: Zero-Waste Routine.\nScene 3: A smiling individual in a sunlit bathroom. Narration: Start your eco-friendly journey with us today. On-screen text: Start your eco-friendly journey today.",
+            "storyboard": [
+                {
+                    "scene_number": 1,
+                    "duration": "0-3s",
+                    "visual": "Close-up of botanical soap bars on wooden slate tiles with eucalyptus.",
+                    "narration": "Care for your skin and the planet with natural ingredients.",
+                    "on_screen_text": "Botanical Care"
+                },
+                {
+                    "scene_number": 2,
+                    "duration": "3-7s",
+                    "visual": "Water splashing over natural lathering soap.",
+                    "narration": "Eliminating plastic bottles is a gentle step toward zero waste.",
+                    "on_screen_text": "Zero-Waste Routine"
+                },
+                {
+                    "scene_number": 3,
+                    "duration": "7-11s",
+                    "visual": "Person smiling in a bright, plant-filled bathroom.",
+                    "narration": "Start your eco-friendly journey with us today.",
+                    "on_screen_text": "Start your eco-friendly journey today."
+                }
+            ],
+            "brand_alignment_reason": "Highlights natural ingredients and conscious personal care with an inspiring, gentle tone.",
+            "brand_alignment_score": 97.0,
+            "novelty_reason": "Connects personal wellness routines directly with environmental mindfulness.",
+            "historical_insight": "Facebook video content performs exceptionally well for EcoBloom, especially when focusing on home and self-care.",
+            "success_metrics": [
+                "Video views",
+                "Engagement rate",
+                "Saves"
+            ],
+            "campaign_id": "CAMP_008",
+            "brand_name": "EcoBloom",
+            "brand_alignment_score_type": "LLM-estimated score",
+            "originality_analysis": {
+                "historical_similarity_percentage": 28.92,
+                "internal_similarity_percentage": 7.83,
+                "maximum_similarity_percentage": 28.92,
+                "originality_score": 71.08,
+                "originality_status": "Low Lexical Similarity",
+                "closest_campaign": "CAMP_001",
+                "historical_references_checked": 103,
+                "historical_matches": [
+                    {
+                        "reference_id": "POST_054",
+                        "source": "Historical Post",
+                        "platform": "Facebook",
+                        "caption": "Together, we can make a difference. Care for your skin and the planet. Start your eco-friendly journey today.",
+                        "text_similarity": 0.2892,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.2892,
+                        "classification": "Low Similarity"
+                    },
+                    {
+                        "reference_id": "POST_089",
+                        "source": "Historical Post",
+                        "platform": "Facebook",
+                        "caption": "Simple choices can create lasting impact. Protect the planet for future generations. Start your eco-friendly journey today.",
+                        "text_similarity": 0.218,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.218,
+                        "classification": "Low Similarity"
+                    },
+                    {
+                        "reference_id": "POST_009",
+                        "source": "Historical Post",
+                        "platform": "LinkedIn",
+                        "caption": "Simple choices can create lasting impact. Protect the planet for future generations. Start your eco-friendly journey today.",
+                        "text_similarity": 0.218,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.218,
+                        "classification": "Low Similarity"
+                    }
+                ],
+                "method": "TF-IDF lexical similarity",
+                "disclaimer": "Low lexical similarity does not prove semantic or creative originality."
+            },
+            "historical_hashtag_recommendations": [
+                {
+                    "hashtag": "#ecobloom",
+                    "recommendation_score": 51.87,
+                    "topic_relevance": 9.37,
+                    "engagement_score": 79.01,
+                    "frequency_score": 100.0,
+                    "average_engagement": 5.94,
+                    "usage_count": 22,
+                    "platforms": [
+                        "Facebook"
+                    ],
+                    "reason": "Used in 22 historical posts with 5.94% average engagement."
+                },
+                {
+                    "hashtag": "#greenlifestyle",
+                    "recommendation_score": 47.34,
+                    "topic_relevance": 9.66,
+                    "engagement_score": 100.0,
+                    "frequency_score": 40.0,
+                    "average_engagement": 6.55,
+                    "usage_count": 10,
+                    "platforms": [
+                        "Facebook"
+                    ],
+                    "reason": "Used in 10 historical posts with 6.55% average engagement."
+                },
+                {
+                    "hashtag": "#savetheplanet",
+                    "recommendation_score": 44.78,
+                    "topic_relevance": 4.66,
+                    "engagement_score": 93.39,
+                    "frequency_score": 50.0,
+                    "average_engagement": 6.36,
+                    "usage_count": 12,
+                    "platforms": [
+                        "Facebook"
+                    ],
+                    "reason": "Used in 12 historical posts with 6.36% average engagement."
+                },
+                {
+                    "hashtag": "#sustainableliving",
+                    "recommendation_score": 44.77,
+                    "topic_relevance": 8.73,
+                    "engagement_score": 93.83,
+                    "frequency_score": 40.0,
+                    "average_engagement": 6.37,
+                    "usage_count": 10,
+                    "platforms": [
+                        "Facebook"
+                    ],
+                    "reason": "Used in 10 historical posts with 6.37% average engagement."
+                },
+                {
+                    "hashtag": "#earthfriendly",
+                    "recommendation_score": 42.58,
+                    "topic_relevance": 9.95,
+                    "engagement_score": 86.0,
+                    "frequency_score": 40.0,
+                    "average_engagement": 6.15,
+                    "usage_count": 10,
+                    "platforms": [
+                        "Facebook"
+                    ],
+                    "reason": "Used in 10 historical posts with 6.15% average engagement."
+                }
+            ],
+            "performance_prediction": {
+                "predicted_engagement_rate": 6.9,
+                "recommended_day": "Wednesday",
+                "recommended_hour": "12:00",
+                "schedule_source": "Historical observed time slot",
+                "historical_schedule_evidence": {
+                    "time_slot": "Wednesday 12:00",
+                    "average_engagement": 8.0,
+                    "median_engagement": 8.0,
+                    "post_count": 2
+                },
+                "model": "Random Forest Regressor",
+                "disclaimer": "Estimated from historical data. Actual engagement may differ substantially."
+            }
+        },
+        {
+            "campaign_name": "The Hydration Horizon",
+            "concept": "An engaging carousel exploring the lifetime impact of carrying reusable bottles and reducing single-use plastics.",
+            "platform": "Instagram",
+            "content_format": "Carousel",
+            "objective": "Increase Brand Awareness and Engagement",
+            "target_audience": "Active lifestyle practitioners and environmentally conscious individuals",
+            "content_pillar": "Sustainability Education",
+            "caption": "Stay hydrated while honoring the planet. Each time you reach for your reusable bottle, you prevent single-use plastic waste from entering our natural ecosystems. Inspire someone to live sustainably today.",
+            "hooks": [
+                "How many single-use bottles did your reusable companion save this year?",
+                "Simple hydration habits for a plastic-free future."
+            ],
+            "hashtags": [
+                "#EcoBloom",
+                "#ZeroWaste",
+                "#SustainableLiving"
+            ],
+            "call_to_action": "Inspire someone to live sustainably.",
+            "visual_concept": "A sleek stainless steel or glass water bottle photographed against outdoor natural landscapes, such as mountain trails and forest streams.",
+            "design_guidelines": [
+                "Earthy green gradients with crisp white minimalist typography.",
+                "Clear step-by-step swipe guidance.",
+                "High-resolution outdoor photography."
+            ],
+            "video_script": "",
+            "storyboard": [],
+            "brand_alignment_reason": "Promotes plastic reduction through positive encouragement and clear lifestyle visuals.",
+            "brand_alignment_score": 95.0,
+            "novelty_reason": "Frames hydration as an ongoing personal commitment to earth protection.",
+            "historical_insight": "Instagram carousel posts perform well when addressing everyday lifestyle habits like hydration.",
+            "success_metrics": [
+                "Swipe-through rate",
+                "Saves",
+                "Shares"
+            ],
+            "campaign_id": "CAMP_009",
+            "brand_name": "EcoBloom",
+            "brand_alignment_score_type": "LLM-estimated score",
+            "originality_analysis": {
+                "historical_similarity_percentage": 20.57,
+                "internal_similarity_percentage": 8.77,
+                "maximum_similarity_percentage": 20.57,
+                "originality_score": 79.43,
+                "originality_status": "Low Lexical Similarity",
+                "closest_campaign": "CAMP_002",
+                "historical_references_checked": 103,
+                "historical_matches": [
+                    {
+                        "reference_id": "POST_033",
+                        "source": "Historical Post",
+                        "platform": "LinkedIn",
+                        "caption": "Live consciously and inspire change. Carry your essentials sustainably. Inspire someone to live sustainably.",
+                        "text_similarity": 0.2057,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.2057,
+                        "classification": "Low Similarity"
+                    },
+                    {
+                        "reference_id": "POST_058",
+                        "source": "Historical Post",
+                        "platform": "Facebook",
+                        "caption": "Choose better for yourself and the planet. Choose conscious fashion every day. Inspire someone to live sustainably.",
+                        "text_similarity": 0.196,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.196,
+                        "classification": "Low Similarity"
+                    },
+                    {
+                        "reference_id": "POST_050",
+                        "source": "Historical Post",
+                        "platform": "LinkedIn",
+                        "caption": "Sustainable living can be simple. Create a healthier and greener home. Inspire someone to live sustainably.",
+                        "text_similarity": 0.1747,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.1747,
+                        "classification": "Low Similarity"
+                    }
+                ],
+                "method": "TF-IDF lexical similarity",
+                "disclaimer": "Low lexical similarity does not prove semantic or creative originality."
+            },
+            "historical_hashtag_recommendations": [
+                {
+                    "hashtag": "#ecobloom",
+                    "recommendation_score": 51.41,
+                    "topic_relevance": 6.22,
+                    "engagement_score": 81.76,
+                    "frequency_score": 100.0,
+                    "average_engagement": 5.57,
+                    "usage_count": 27,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 27 historical posts with 5.57% average engagement."
+                },
+                {
+                    "hashtag": "#savetheplanet",
+                    "recommendation_score": 45.31,
+                    "topic_relevance": 6.25,
+                    "engagement_score": 100.0,
+                    "frequency_score": 37.5,
+                    "average_engagement": 6.24,
+                    "usage_count": 12,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 12 historical posts with 6.24% average engagement."
+                },
+                {
+                    "hashtag": "#consciousliving",
+                    "recommendation_score": 43.33,
+                    "topic_relevance": 4.97,
+                    "engagement_score": 88.84,
+                    "frequency_score": 50.0,
+                    "average_engagement": 5.83,
+                    "usage_count": 15,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 15 historical posts with 5.83% average engagement."
+                },
+                {
+                    "hashtag": "#zerowaste",
+                    "recommendation_score": 41.82,
+                    "topic_relevance": 5.45,
+                    "engagement_score": 83.9,
+                    "frequency_score": 50.0,
+                    "average_engagement": 5.65,
+                    "usage_count": 15,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 15 historical posts with 5.65% average engagement."
+                },
+                {
+                    "hashtag": "#ecoproducts",
+                    "recommendation_score": 40.41,
+                    "topic_relevance": 5.82,
+                    "engagement_score": 86.53,
+                    "frequency_score": 37.5,
+                    "average_engagement": 5.75,
+                    "usage_count": 12,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 12 historical posts with 5.75% average engagement."
+                }
+            ],
+            "performance_prediction": {
+                "predicted_engagement_rate": 5.56,
+                "recommended_day": "Friday",
+                "recommended_hour": "15:00",
+                "schedule_source": "Historical observed time slot",
+                "historical_schedule_evidence": {
+                    "time_slot": "Friday 15:00",
+                    "average_engagement": 7.33,
+                    "median_engagement": 7.33,
+                    "post_count": 2
+                },
+                "model": "Random Forest Regressor",
+                "disclaimer": "Estimated from historical data. Actual engagement may differ substantially."
+            }
+        },
+        {
+            "campaign_name": "Conscious Packaging Reflections",
+            "concept": "An insightful LinkedIn post and infographic exploring how minor shifts in supply chain packaging create major environmental ripples.",
+            "platform": "LinkedIn",
+            "content_format": "Image",
+            "objective": "Increase Brand Awareness and Engagement",
+            "target_audience": "Business leaders, eco-conscious professionals, and sustainable brand advocates",
+            "content_pillar": "Conscious Consumption",
+            "caption": "Small packaging changes make a profound difference across our supply chains. When businesses prioritize compostable and minimalist materials, we protect our planet for future generations. Let's grow a greener future together.",
+            "hooks": [
+                "How can supply chains embrace minimalist, zero-waste packaging?",
+                "The ripple effect of conscious packaging decisions."
+            ],
+            "hashtags": [
+                "#EcoBloom",
+                "#ConsciousLiving",
+                "#SustainableLiving"
+            ],
+            "call_to_action": "Join our green community.",
+            "visual_concept": "A clean, elegant infographic illustrating packaging lifecycle improvements from plant-based materials to soil compost.",
+            "design_guidelines": [
+                "Professional corporate green and soft neutral color palette.",
+                "Structured data visualization with high legibility.",
+                "Minimalist layout without clutter."
+            ],
+            "video_script": "",
+            "storyboard": [],
+            "brand_alignment_reason": "Aligns with core values of environmental sustainability and conscious consumption in a professional context.",
+            "brand_alignment_score": 96.0,
+            "novelty_reason": "Brings systemic sustainability topics into an accessible, visually clean format for professionals.",
+            "historical_insight": "LinkedIn content focused on systemic eco-friendly practices achieves steady professional engagement.",
+            "success_metrics": [
+                "Reposts",
+                "Comments",
+                "Professional follower growth"
+            ],
+            "campaign_id": "CAMP_010",
+            "brand_name": "EcoBloom",
+            "brand_alignment_score_type": "LLM-estimated score",
+            "originality_analysis": {
+                "historical_similarity_percentage": 29.65,
+                "internal_similarity_percentage": 10.86,
+                "maximum_similarity_percentage": 29.65,
+                "originality_score": 70.35,
+                "originality_status": "Low Lexical Similarity",
+                "closest_campaign": "CAMP_002",
+                "historical_references_checked": 103,
+                "historical_matches": [
+                    {
+                        "reference_id": "POST_045",
+                        "source": "Historical Post",
+                        "platform": "LinkedIn",
+                        "caption": "Let's grow a greener future together. Small packaging changes make a difference. Save this post for later.",
+                        "text_similarity": 0.2965,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.2965,
+                        "classification": "Low Similarity"
+                    },
+                    {
+                        "reference_id": "POST_035",
+                        "source": "Historical Post",
+                        "platform": "Instagram",
+                        "caption": "Let's grow a greener future together. Small packaging changes make a difference. Save this post for later.",
+                        "text_similarity": 0.2965,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.2965,
+                        "classification": "Low Similarity"
+                    },
+                    {
+                        "reference_id": "POST_055",
+                        "source": "Historical Post",
+                        "platform": "Facebook",
+                        "caption": "Let's grow a greener future together. Small packaging changes make a difference. Share your sustainable habits with us.",
+                        "text_similarity": 0.2788,
+                        "exact_duplicate": false,
+                        "similarity_score": 0.2788,
+                        "classification": "Low Similarity"
+                    }
+                ],
+                "method": "TF-IDF lexical similarity",
+                "disclaimer": "Low lexical similarity does not prove semantic or creative originality."
+            },
+            "historical_hashtag_recommendations": [
+                {
+                    "hashtag": "#ecobloom",
+                    "recommendation_score": 50.77,
+                    "topic_relevance": 11.02,
+                    "engagement_score": 73.76,
+                    "frequency_score": 100.0,
+                    "average_engagement": 5.02,
+                    "usage_count": 41,
+                    "platforms": [
+                        "LinkedIn"
+                    ],
+                    "reason": "Used in 41 historical posts with 5.02% average engagement."
+                },
+                {
+                    "hashtag": "#gogreen",
+                    "recommendation_score": 44.35,
+                    "topic_relevance": 12.02,
+                    "engagement_score": 77.94,
+                    "frequency_score": 58.33,
+                    "average_engagement": 5.15,
+                    "usage_count": 26,
+                    "platforms": [
+                        "LinkedIn"
+                    ],
+                    "reason": "Used in 26 historical posts with 5.15% average engagement."
+                },
+                {
+                    "hashtag": "#zerowaste",
+                    "recommendation_score": 44.07,
+                    "topic_relevance": 7.8,
+                    "engagement_score": 100.0,
+                    "frequency_score": 27.78,
+                    "average_engagement": 5.81,
+                    "usage_count": 15,
+                    "platforms": [
+                        "LinkedIn"
+                    ],
+                    "reason": "Used in 15 historical posts with 5.81% average engagement."
+                },
+                {
+                    "hashtag": "#consciousliving",
+                    "recommendation_score": 42.29,
+                    "topic_relevance": 12.89,
+                    "engagement_score": 80.44,
+                    "frequency_score": 41.67,
+                    "average_engagement": 5.22,
+                    "usage_count": 20,
+                    "platforms": [
+                        "LinkedIn"
+                    ],
+                    "reason": "Used in 20 historical posts with 5.22% average engagement."
+                },
+                {
+                    "hashtag": "#savetheplanet",
+                    "recommendation_score": 41.12,
+                    "topic_relevance": 11.02,
+                    "engagement_score": 77.93,
+                    "frequency_score": 44.44,
+                    "average_engagement": 5.15,
+                    "usage_count": 21,
+                    "platforms": [
+                        "LinkedIn"
+                    ],
+                    "reason": "Used in 21 historical posts with 5.15% average engagement."
+                }
+            ],
+            "performance_prediction": {
+                "predicted_engagement_rate": 4.64,
+                "recommended_day": "Wednesday",
+                "recommended_hour": "08:00",
+                "schedule_source": "Historical observed time slot",
+                "historical_schedule_evidence": {
+                    "time_slot": "Wednesday 08:00",
+                    "average_engagement": 6.73,
+                    "median_engagement": 6.73,
+                    "post_count": 2
+                },
+                "model": "Random Forest Regressor",
+                "disclaimer": "Estimated from historical data. Actual engagement may differ substantially."
+            }
+        }
+    ],
+    "generated_at": "2026-12-12T15:24:45.958778",
+    "limitations": [
+        "Brand alignment scores are LLM estimates.",
+        "Originality scores use lexical similarity.",
+        "Low similarity does not prove creative novelty.",
+        "Engagement predictions are not guarantees.",
+        "EcoBloom demonstration data is synthetic.",
+        "Video outputs are scripts and storyboards, not rendered videos."
+    ],
+    "summary": {
+        "total_campaigns": 10,
+        "platform_distribution": {
+            "Instagram": 4,
+            "Facebook": 3,
+            "LinkedIn": 3
+        },
+        "format_distribution": {
+            "Video": 4,
+            "Carousel": 3,
+            "Image": 3
+        },
+        "average_brand_alignment": 96.3,
+        "average_originality": 80.91,
+        "average_predicted_engagement": 5.97,
+        "successful_predictions": 10,
+        "campaigns_requiring_similarity_review": 0
+    },
+    "collection_id": 1
+}

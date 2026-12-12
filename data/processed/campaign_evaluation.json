@@ -1,0 +1,147 @@
+{
+    "brand_name": "EcoBloom",
+    "collection_id": 1,
+    "total_campaigns": 10,
+    "historical_posts_analyzed": 100,
+    "total_tests": 22,
+    "passed": 22,
+    "failed": 0,
+    "test_pass_rate": 100.0,
+    "campaign_metrics": {
+        "total_campaigns": 10,
+        "platform_distribution": {
+            "Instagram": 4,
+            "Facebook": 3,
+            "LinkedIn": 3
+        },
+        "format_distribution": {
+            "Video": 4,
+            "Carousel": 3,
+            "Image": 3
+        },
+        "average_brand_alignment": 96.3,
+        "average_originality": 80.91,
+        "average_predicted_engagement": 5.97,
+        "successful_predictions": 10,
+        "campaigns_requiring_similarity_review": 0
+    },
+    "results": [
+        {
+            "test": "Exactly 10 Campaign Concepts",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "100 Historical Posts Analyzed",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "Campaign Schema Validation",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "Unique Campaign IDs",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "Unique Campaign Names",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "All Three Platforms Covered",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "All Three Content Formats Covered",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "Required Campaign Content Completeness",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "Hooks and Hashtags Availability",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "Video Scripts and Storyboards",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "Brand Alignment Score Validity",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "Originality Score Validity",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "Historical Reference Coverage",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "No Detected Exact Duplicate Captions",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "Campaign Similarity Threshold Check",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "Engagement Prediction Validity",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "Publishing Schedule Validity",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "Historical Hashtag Recommendations",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "Campaign Summary Consistency",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "Complete Campaign Collection Validation",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "Campaign Database Persistence",
+            "status": "PASS",
+            "details": "Validation successful."
+        },
+        {
+            "test": "Campaign JSON Report Export",
+            "status": "PASS",
+            "details": "Validation successful."
+        }
+    ],
+    "limitations": [
+        "Functional validation does not establish creative quality or factual accuracy.",
+        "Brand alignment scores are LLM estimates.",
+        "Originality uses lexical similarity rather than independent semantic evaluation.",
+        "Engagement predictions use synthetic historical training data.",
+        "Video scripts and storyboards are conceptual outputs, not rendered videos."
+    ]
+}

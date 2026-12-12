@@ -1,0 +1,101 @@
+post_id,topic,is_inconsistent
+POST_001,Reusable Bottles,False
+POST_002,Bamboo Toothbrushes,False
+POST_003,Eco Bags,False
+POST_004,Organic Skincare,True
+POST_005,Recycled Packaging,False
+POST_006,Plant-Based Products,False
+POST_007,Zero Waste Living,False
+POST_008,Sustainable Fashion,False
+POST_009,Earth Awareness,False
+POST_010,Green Home,False
+POST_011,Reusable Bottles,False
+POST_012,Bamboo Toothbrushes,False
+POST_013,Eco Bags,False
+POST_014,Organic Skincare,True
+POST_015,Recycled Packaging,True
+POST_016,Plant-Based Products,False
+POST_017,Zero Waste Living,False
+POST_018,Sustainable Fashion,True
+POST_019,Earth Awareness,False
+POST_020,Green Home,False
+POST_021,Reusable Bottles,False
+POST_022,Bamboo Toothbrushes,False
+POST_023,Eco Bags,False
+POST_024,Organic Skincare,False
+POST_025,Recycled Packaging,False
+POST_026,Plant-Based Products,False
+POST_027,Zero Waste Living,False
+POST_028,Sustainable Fashion,False
+POST_029,Earth Awareness,True
+POST_030,Green Home,False
+POST_031,Reusable Bottles,False
+POST_032,Bamboo Toothbrushes,True
+POST_033,Eco Bags,False
+POST_034,Organic Skincare,False
+POST_035,Recycled Packaging,False
+POST_036,Plant-Based Products,True
+POST_037,Zero Waste Living,False
+POST_038,Sustainable Fashion,False
+POST_039,Earth Awareness,False
+POST_040,Green Home,False
+POST_041,Reusable Bottles,False
+POST_042,Bamboo Toothbrushes,False
+POST_043,Eco Bags,False
+POST_044,Organic Skincare,False
+POST_045,Recycled Packaging,False
+POST_046,Plant-Based Products,False
+POST_047,Zero Waste Living,False
+POST_048,Sustainable Fashion,False
+POST_049,Earth Awareness,False
+POST_050,Green Home,False
+POST_051,Reusable Bottles,False
+POST_052,Bamboo Toothbrushes,False
+POST_053,Eco Bags,False
+POST_054,Organic Skincare,False
+POST_055,Recycled Packaging,False
+POST_056,Plant-Based Products,False
+POST_057,Zero Waste Living,False
+POST_058,Sustainable Fashion,False
+POST_059,Earth Awareness,False
+POST_060,Green Home,False
+POST_061,Reusable Bottles,False
+POST_062,Bamboo Toothbrushes,False
+POST_063,Eco Bags,False
+POST_064,Organic Skincare,False
+POST_065,Recycled Packaging,False
+POST_066,Plant-Based Products,False
+POST_067,Zero Waste Living,False
+POST_068,Sustainable Fashion,False
+POST_069,Earth Awareness,False
+POST_070,Green Home,False
+POST_071,Reusable Bottles,False
+POST_072,Bamboo Toothbrushes,False
+POST_073,Eco Bags,False
+POST_074,Organic Skincare,False
+POST_075,Recycled Packaging,False
+POST_076,Plant-Based Products,False
+POST_077,Zero Waste Living,False
+POST_078,Sustainable Fashion,False
+POST_079,Earth Awareness,False
+POST_080,Green Home,False
+POST_081,Reusable Bottles,False
+POST_082,Bamboo Toothbrushes,True
+POST_083,Eco Bags,False
+POST_084,Organic Skincare,False
+POST_085,Recycled Packaging,False
+POST_086,Plant-Based Products,False
+POST_087,Zero Waste Living,True
+POST_088,Sustainable Fashion,False
+POST_089,Earth Awareness,False
+POST_090,Green Home,False
+POST_091,Reusable Bottles,False
+POST_092,Bamboo Toothbrushes,False
+POST_093,Eco Bags,False
+POST_094,Organic Skincare,False
+POST_095,Recycled Packaging,True
+POST_096,Plant-Based Products,False
+POST_097,Zero Waste Living,False
+POST_098,Sustainable Fashion,False
+POST_099,Earth Awareness,False
+POST_100,Green Home,False

@@ -1,0 +1,421 @@
+{
+    "topic_recommendations": {
+        "brand_name": "EcoBloom",
+        "platform": "Instagram",
+        "topic": "Sustainable living and zero-waste habits",
+        "total_candidates": 13,
+        "minimum_usage": 2,
+        "weights": {
+            "topic_relevance": 0.45,
+            "engagement_performance": 0.35,
+            "usage_frequency": 0.2
+        },
+        "recommendations": [
+            {
+                "hashtag": "#ecobloom",
+                "recommendation_score": 54.11,
+                "topic_relevance": 12.2,
+                "engagement_score": 81.76,
+                "frequency_score": 100.0,
+                "average_engagement": 5.57,
+                "usage_count": 27,
+                "platforms": [
+                    "Instagram"
+                ],
+                "reason": "Used in 27 historical posts with 5.57% average engagement."
+            },
+            {
+                "hashtag": "#savetheplanet",
+                "recommendation_score": 46.51,
+                "topic_relevance": 8.91,
+                "engagement_score": 100.0,
+                "frequency_score": 37.5,
+                "average_engagement": 6.24,
+                "usage_count": 12,
+                "platforms": [
+                    "Instagram"
+                ],
+                "reason": "Used in 12 historical posts with 6.24% average engagement."
+            },
+            {
+                "hashtag": "#consciousliving",
+                "recommendation_score": 46.33,
+                "topic_relevance": 11.64,
+                "engagement_score": 88.84,
+                "frequency_score": 50.0,
+                "average_engagement": 5.83,
+                "usage_count": 15,
+                "platforms": [
+                    "Instagram"
+                ],
+                "reason": "Used in 15 historical posts with 5.83% average engagement."
+            },
+            {
+                "hashtag": "#zerowaste",
+                "recommendation_score": 45.04,
+                "topic_relevance": 12.61,
+                "engagement_score": 83.9,
+                "frequency_score": 50.0,
+                "average_engagement": 5.65,
+                "usage_count": 15,
+                "platforms": [
+                    "Instagram"
+                ],
+                "reason": "Used in 15 historical posts with 5.65% average engagement."
+            },
+            {
+                "hashtag": "#ecoproducts",
+                "recommendation_score": 43.35,
+                "topic_relevance": 12.36,
+                "engagement_score": 86.53,
+                "frequency_score": 37.5,
+                "average_engagement": 5.75,
+                "usage_count": 12,
+                "platforms": [
+                    "Instagram"
+                ],
+                "reason": "Used in 12 historical posts with 5.75% average engagement."
+            },
+            {
+                "hashtag": "#gogreen",
+                "recommendation_score": 42.3,
+                "topic_relevance": 8.01,
+                "engagement_score": 98.67,
+                "frequency_score": 20.83,
+                "average_engagement": 6.19,
+                "usage_count": 8,
+                "platforms": [
+                    "Instagram"
+                ],
+                "reason": "Used in 8 historical posts with 6.19% average engagement."
+            },
+            {
+                "hashtag": "#ecofriendly",
+                "recommendation_score": 41.62,
+                "topic_relevance": 13.04,
+                "engagement_score": 73.56,
+                "frequency_score": 50.0,
+                "average_engagement": 5.27,
+                "usage_count": 15,
+                "platforms": [
+                    "Instagram"
+                ],
+                "reason": "Used in 15 historical posts with 5.27% average engagement."
+            },
+            {
+                "hashtag": "#greenlifestyle",
+                "recommendation_score": 38.52,
+                "topic_relevance": 11.65,
+                "engagement_score": 76.03,
+                "frequency_score": 33.33,
+                "average_engagement": 5.36,
+                "usage_count": 11,
+                "platforms": [
+                    "Instagram"
+                ],
+                "reason": "Used in 11 historical posts with 5.36% average engagement."
+            },
+            {
+                "hashtag": "#sustainableliving",
+                "recommendation_score": 35.85,
+                "topic_relevance": 13.56,
+                "engagement_score": 65.94,
+                "frequency_score": 33.33,
+                "average_engagement": 4.99,
+                "usage_count": 11,
+                "platforms": [
+                    "Instagram"
+                ],
+                "reason": "Used in 11 historical posts with 4.99% average engagement."
+            },
+            {
+                "hashtag": "#earthfriendly",
+                "recommendation_score": 28.95,
+                "topic_relevance": 6.05,
+                "engagement_score": 60.65,
+                "frequency_score": 25.0,
+                "average_engagement": 4.8,
+                "usage_count": 9,
+                "platforms": [
+                    "Instagram"
+                ],
+                "reason": "Used in 9 historical posts with 4.80% average engagement."
+            }
+        ],
+        "suggested_hashtags": "#ecobloom #savetheplanet #consciousliving #zerowaste #ecoproducts #gogreen #ecofriendly #greenlifestyle #sustainableliving #earthfriendly",
+        "generated_at": "2026-12-12T15:04:14.843492",
+        "limitations": [
+            "Based on historical brand data.",
+            "Topic relevance uses lexical TF-IDF similarity.",
+            "Historical engagement does not establish causation.",
+            "Scores are heuristic rankings.",
+            "Recommendations are not live trending hashtags."
+        ]
+    },
+    "platform_recommendations": {
+        "Instagram": {
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "topic": "Sustainable living and zero-waste habits",
+            "total_candidates": 13,
+            "minimum_usage": 2,
+            "weights": {
+                "topic_relevance": 0.45,
+                "engagement_performance": 0.35,
+                "usage_frequency": 0.2
+            },
+            "recommendations": [
+                {
+                    "hashtag": "#ecobloom",
+                    "recommendation_score": 54.11,
+                    "topic_relevance": 12.2,
+                    "engagement_score": 81.76,
+                    "frequency_score": 100.0,
+                    "average_engagement": 5.57,
+                    "usage_count": 27,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 27 historical posts with 5.57% average engagement."
+                },
+                {
+                    "hashtag": "#savetheplanet",
+                    "recommendation_score": 46.51,
+                    "topic_relevance": 8.91,
+                    "engagement_score": 100.0,
+                    "frequency_score": 37.5,
+                    "average_engagement": 6.24,
+                    "usage_count": 12,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 12 historical posts with 6.24% average engagement."
+                },
+                {
+                    "hashtag": "#consciousliving",
+                    "recommendation_score": 46.33,
+                    "topic_relevance": 11.64,
+                    "engagement_score": 88.84,
+                    "frequency_score": 50.0,
+                    "average_engagement": 5.83,
+                    "usage_count": 15,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 15 historical posts with 5.83% average engagement."
+                },
+                {
+                    "hashtag": "#zerowaste",
+                    "recommendation_score": 45.04,
+                    "topic_relevance": 12.61,
+                    "engagement_score": 83.9,
+                    "frequency_score": 50.0,
+                    "average_engagement": 5.65,
+                    "usage_count": 15,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 15 historical posts with 5.65% average engagement."
+                },
+                {
+                    "hashtag": "#ecoproducts",
+                    "recommendation_score": 43.35,
+                    "topic_relevance": 12.36,
+                    "engagement_score": 86.53,
+                    "frequency_score": 37.5,
+                    "average_engagement": 5.75,
+                    "usage_count": 12,
+                    "platforms": [
+                        "Instagram"
+                    ],
+                    "reason": "Used in 12 historical posts with 5.75% average engagement."
+                }
+            ],
+            "suggested_hashtags": "#ecobloom #savetheplanet #consciousliving #zerowaste #ecoproducts",
+            "generated_at": "2026-12-12T15:04:14.859640",
+            "limitations": [
+                "Based on historical brand data.",
+                "Topic relevance uses lexical TF-IDF similarity.",
+                "Historical engagement does not establish causation.",
+                "Scores are heuristic rankings.",
+                "Recommendations are not live trending hashtags."
+            ]
+        },
+        "Facebook": {
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "topic": "Sustainable living and zero-waste habits",
+            "total_candidates": 13,
+            "minimum_usage": 2,
+            "weights": {
+                "topic_relevance": 0.45,
+                "engagement_performance": 0.35,
+                "usage_frequency": 0.2
+            },
+            "recommendations": [
+                {
+                    "hashtag": "#ecobloom",
+                    "recommendation_score": 52.32,
+                    "topic_relevance": 10.36,
+                    "engagement_score": 79.01,
+                    "frequency_score": 100.0,
+                    "average_engagement": 5.94,
+                    "usage_count": 22,
+                    "platforms": [
+                        "Facebook"
+                    ],
+                    "reason": "Used in 22 historical posts with 5.94% average engagement."
+                },
+                {
+                    "hashtag": "#greenlifestyle",
+                    "recommendation_score": 48.46,
+                    "topic_relevance": 12.13,
+                    "engagement_score": 100.0,
+                    "frequency_score": 40.0,
+                    "average_engagement": 6.55,
+                    "usage_count": 10,
+                    "platforms": [
+                        "Facebook"
+                    ],
+                    "reason": "Used in 10 historical posts with 6.55% average engagement."
+                },
+                {
+                    "hashtag": "#savetheplanet",
+                    "recommendation_score": 46.53,
+                    "topic_relevance": 8.55,
+                    "engagement_score": 93.39,
+                    "frequency_score": 50.0,
+                    "average_engagement": 6.36,
+                    "usage_count": 12,
+                    "platforms": [
+                        "Facebook"
+                    ],
+                    "reason": "Used in 12 historical posts with 6.36% average engagement."
+                },
+                {
+                    "hashtag": "#sustainableliving",
+                    "recommendation_score": 43.97,
+                    "topic_relevance": 6.96,
+                    "engagement_score": 93.83,
+                    "frequency_score": 40.0,
+                    "average_engagement": 6.37,
+                    "usage_count": 10,
+                    "platforms": [
+                        "Facebook"
+                    ],
+                    "reason": "Used in 10 historical posts with 6.37% average engagement."
+                },
+                {
+                    "hashtag": "#earthfriendly",
+                    "recommendation_score": 42.77,
+                    "topic_relevance": 10.38,
+                    "engagement_score": 86.0,
+                    "frequency_score": 40.0,
+                    "average_engagement": 6.15,
+                    "usage_count": 10,
+                    "platforms": [
+                        "Facebook"
+                    ],
+                    "reason": "Used in 10 historical posts with 6.15% average engagement."
+                }
+            ],
+            "suggested_hashtags": "#ecobloom #greenlifestyle #savetheplanet #sustainableliving #earthfriendly",
+            "generated_at": "2026-12-12T15:04:14.872923",
+            "limitations": [
+                "Based on historical brand data.",
+                "Topic relevance uses lexical TF-IDF similarity.",
+                "Historical engagement does not establish causation.",
+                "Scores are heuristic rankings.",
+                "Recommendations are not live trending hashtags."
+            ]
+        },
+        "LinkedIn": {
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "topic": "Sustainable living and zero-waste habits",
+            "total_candidates": 13,
+            "minimum_usage": 2,
+            "weights": {
+                "topic_relevance": 0.45,
+                "engagement_performance": 0.35,
+                "usage_frequency": 0.2
+            },
+            "recommendations": [
+                {
+                    "hashtag": "#ecobloom",
+                    "recommendation_score": 51.47,
+                    "topic_relevance": 12.57,
+                    "engagement_score": 73.76,
+                    "frequency_score": 100.0,
+                    "average_engagement": 5.02,
+                    "usage_count": 41,
+                    "platforms": [
+                        "LinkedIn"
+                    ],
+                    "reason": "Used in 41 historical posts with 5.02% average engagement."
+                },
+                {
+                    "hashtag": "#gogreen",
+                    "recommendation_score": 44.81,
+                    "topic_relevance": 13.03,
+                    "engagement_score": 77.94,
+                    "frequency_score": 58.33,
+                    "average_engagement": 5.15,
+                    "usage_count": 26,
+                    "platforms": [
+                        "LinkedIn"
+                    ],
+                    "reason": "Used in 26 historical posts with 5.15% average engagement."
+                },
+                {
+                    "hashtag": "#zerowaste",
+                    "recommendation_score": 44.49,
+                    "topic_relevance": 8.75,
+                    "engagement_score": 100.0,
+                    "frequency_score": 27.78,
+                    "average_engagement": 5.81,
+                    "usage_count": 15,
+                    "platforms": [
+                        "LinkedIn"
+                    ],
+                    "reason": "Used in 15 historical posts with 5.81% average engagement."
+                },
+                {
+                    "hashtag": "#consciousliving",
+                    "recommendation_score": 43.08,
+                    "topic_relevance": 14.64,
+                    "engagement_score": 80.44,
+                    "frequency_score": 41.67,
+                    "average_engagement": 5.22,
+                    "usage_count": 20,
+                    "platforms": [
+                        "LinkedIn"
+                    ],
+                    "reason": "Used in 20 historical posts with 5.22% average engagement."
+                },
+                {
+                    "hashtag": "#savetheplanet",
+                    "recommendation_score": 42.61,
+                    "topic_relevance": 14.33,
+                    "engagement_score": 77.93,
+                    "frequency_score": 44.44,
+                    "average_engagement": 5.15,
+                    "usage_count": 21,
+                    "platforms": [
+                        "LinkedIn"
+                    ],
+                    "reason": "Used in 21 historical posts with 5.15% average engagement."
+                }
+            ],
+            "suggested_hashtags": "#ecobloom #gogreen #zerowaste #consciousliving #savetheplanet",
+            "generated_at": "2026-12-12T15:04:14.889276",
+            "limitations": [
+                "Based on historical brand data.",
+                "Topic relevance uses lexical TF-IDF similarity.",
+                "Historical engagement does not establish causation.",
+                "Scores are heuristic rankings.",
+                "Recommendations are not live trending hashtags."
+            ]
+        }
+    }
+}

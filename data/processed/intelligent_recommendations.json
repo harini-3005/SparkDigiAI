@@ -1,0 +1,794 @@
+{
+    "brand_name": "EcoBloom",
+    "platform": "Instagram",
+    "topic": "Sustainable living and zero-waste habits",
+    "hashtag_recommendations": {
+        "brand_name": "EcoBloom",
+        "platform": "Instagram",
+        "topic": "Sustainable living and zero-waste habits",
+        "total_candidates": 13,
+        "minimum_usage": 2,
+        "weights": {
+            "topic_relevance": 0.45,
+            "engagement_performance": 0.35,
+            "usage_frequency": 0.2
+        },
+        "recommendations": [
+            {
+                "hashtag": "#ecobloom",
+                "recommendation_score": 54.11,
+                "topic_relevance": 12.2,
+                "engagement_score": 81.76,
+                "frequency_score": 100.0,
+                "average_engagement": 5.57,
+                "usage_count": 27,
+                "platforms": [
+                    "Instagram"
+                ],
+                "reason": "Used in 27 historical posts with 5.57% average engagement."
+            },
+            {
+                "hashtag": "#savetheplanet",
+                "recommendation_score": 46.51,
+                "topic_relevance": 8.91,
+                "engagement_score": 100.0,
+                "frequency_score": 37.5,
+                "average_engagement": 6.24,
+                "usage_count": 12,
+                "platforms": [
+                    "Instagram"
+                ],
+                "reason": "Used in 12 historical posts with 6.24% average engagement."
+            },
+            {
+                "hashtag": "#consciousliving",
+                "recommendation_score": 46.33,
+                "topic_relevance": 11.64,
+                "engagement_score": 88.84,
+                "frequency_score": 50.0,
+                "average_engagement": 5.83,
+                "usage_count": 15,
+                "platforms": [
+                    "Instagram"
+                ],
+                "reason": "Used in 15 historical posts with 5.83% average engagement."
+            },
+            {
+                "hashtag": "#zerowaste",
+                "recommendation_score": 45.04,
+                "topic_relevance": 12.61,
+                "engagement_score": 83.9,
+                "frequency_score": 50.0,
+                "average_engagement": 5.65,
+                "usage_count": 15,
+                "platforms": [
+                    "Instagram"
+                ],
+                "reason": "Used in 15 historical posts with 5.65% average engagement."
+            },
+            {
+                "hashtag": "#ecoproducts",
+                "recommendation_score": 43.35,
+                "topic_relevance": 12.36,
+                "engagement_score": 86.53,
+                "frequency_score": 37.5,
+                "average_engagement": 5.75,
+                "usage_count": 12,
+                "platforms": [
+                    "Instagram"
+                ],
+                "reason": "Used in 12 historical posts with 5.75% average engagement."
+            },
+            {
+                "hashtag": "#gogreen",
+                "recommendation_score": 42.3,
+                "topic_relevance": 8.01,
+                "engagement_score": 98.67,
+                "frequency_score": 20.83,
+                "average_engagement": 6.19,
+                "usage_count": 8,
+                "platforms": [
+                    "Instagram"
+                ],
+                "reason": "Used in 8 historical posts with 6.19% average engagement."
+            },
+            {
+                "hashtag": "#ecofriendly",
+                "recommendation_score": 41.62,
+                "topic_relevance": 13.04,
+                "engagement_score": 73.56,
+                "frequency_score": 50.0,
+                "average_engagement": 5.27,
+                "usage_count": 15,
+                "platforms": [
+                    "Instagram"
+                ],
+                "reason": "Used in 15 historical posts with 5.27% average engagement."
+            },
+            {
+                "hashtag": "#greenlifestyle",
+                "recommendation_score": 38.52,
+                "topic_relevance": 11.65,
+                "engagement_score": 76.03,
+                "frequency_score": 33.33,
+                "average_engagement": 5.36,
+                "usage_count": 11,
+                "platforms": [
+                    "Instagram"
+                ],
+                "reason": "Used in 11 historical posts with 5.36% average engagement."
+            },
+            {
+                "hashtag": "#sustainableliving",
+                "recommendation_score": 35.85,
+                "topic_relevance": 13.56,
+                "engagement_score": 65.94,
+                "frequency_score": 33.33,
+                "average_engagement": 4.99,
+                "usage_count": 11,
+                "platforms": [
+                    "Instagram"
+                ],
+                "reason": "Used in 11 historical posts with 4.99% average engagement."
+            },
+            {
+                "hashtag": "#earthfriendly",
+                "recommendation_score": 28.95,
+                "topic_relevance": 6.05,
+                "engagement_score": 60.65,
+                "frequency_score": 25.0,
+                "average_engagement": 4.8,
+                "usage_count": 9,
+                "platforms": [
+                    "Instagram"
+                ],
+                "reason": "Used in 9 historical posts with 4.80% average engagement."
+            }
+        ],
+        "suggested_hashtags": "#ecobloom #savetheplanet #consciousliving #zerowaste #ecoproducts #gogreen #ecofriendly #greenlifestyle #sustainableliving #earthfriendly",
+        "generated_at": "2026-12-12T15:06:28.553458",
+        "limitations": [
+            "Based on historical brand data.",
+            "Topic relevance uses lexical TF-IDF similarity.",
+            "Historical engagement does not establish causation.",
+            "Scores are heuristic rankings.",
+            "Recommendations are not live trending hashtags."
+        ]
+    },
+    "posting_schedule": {
+        "brand_name": "EcoBloom",
+        "platform": "Instagram",
+        "total_posts": 30,
+        "best_hours": [
+            {
+                "hour": 20,
+                "average_engagement": 6.09,
+                "median_engagement": 5.88,
+                "post_count": 6,
+                "formatted_time": "20:00"
+            },
+            {
+                "hour": 12,
+                "average_engagement": 5.56,
+                "median_engagement": 5.56,
+                "post_count": 5,
+                "formatted_time": "12:00"
+            },
+            {
+                "hour": 8,
+                "average_engagement": 5.42,
+                "median_engagement": 4.65,
+                "post_count": 4,
+                "formatted_time": "08:00"
+            },
+            {
+                "hour": 10,
+                "average_engagement": 5.07,
+                "median_engagement": 3.61,
+                "post_count": 5,
+                "formatted_time": "10:00"
+            },
+            {
+                "hour": 15,
+                "average_engagement": 5.01,
+                "median_engagement": 5.0,
+                "post_count": 7,
+                "formatted_time": "15:00"
+            }
+        ],
+        "best_days": [
+            {
+                "day": "Tuesday",
+                "average_engagement": 6.87,
+                "median_engagement": 4.98,
+                "post_count": 3
+            },
+            {
+                "day": "Friday",
+                "average_engagement": 6.66,
+                "median_engagement": 5.78,
+                "post_count": 6
+            },
+            {
+                "day": "Sunday",
+                "average_engagement": 5.85,
+                "median_engagement": 5.76,
+                "post_count": 5
+            },
+            {
+                "day": "Wednesday",
+                "average_engagement": 5.37,
+                "median_engagement": 5.37,
+                "post_count": 2
+            },
+            {
+                "day": "Monday",
+                "average_engagement": 4.43,
+                "median_engagement": 4.64,
+                "post_count": 6
+            }
+        ],
+        "best_time_slots": [
+            {
+                "time_slot": "Friday 15:00",
+                "average_engagement": 7.33,
+                "median_engagement": 7.33,
+                "post_count": 2
+            },
+            {
+                "time_slot": "Sunday 20:00",
+                "average_engagement": 6.39,
+                "median_engagement": 6.0,
+                "post_count": 3
+            },
+            {
+                "time_slot": "Thursday 08:00",
+                "average_engagement": 6.2,
+                "median_engagement": 6.2,
+                "post_count": 2
+            },
+            {
+                "time_slot": "Friday 12:00",
+                "average_engagement": 5.28,
+                "median_engagement": 5.28,
+                "post_count": 2
+            },
+            {
+                "time_slot": "Thursday 15:00",
+                "average_engagement": 2.43,
+                "median_engagement": 2.43,
+                "post_count": 2
+            }
+        ],
+        "recommended_schedule": {
+            "time_slot": "Friday 15:00",
+            "average_engagement": 7.33,
+            "median_engagement": 7.33,
+            "post_count": 2
+        },
+        "valid_timestamp_posts": 30,
+        "minimum_posts": 2,
+        "limitations": [
+            "Based on historical average engagement.",
+            "Dataset timezone is not independently verified.",
+            "Small sample sizes may produce unstable rankings.",
+            "Historical association does not establish causation."
+        ]
+    },
+    "content_formats": {
+        "brand_name": "EcoBloom",
+        "platform": "Instagram",
+        "total_posts": 30,
+        "format_rankings": [
+            {
+                "content_format": "Video",
+                "average_engagement": 7.31,
+                "median_engagement": 5.76,
+                "post_count": 7
+            },
+            {
+                "content_format": "Carousel",
+                "average_engagement": 4.84,
+                "median_engagement": 5.23,
+                "post_count": 8
+            },
+            {
+                "content_format": "Image",
+                "average_engagement": 4.56,
+                "median_engagement": 4.5,
+                "post_count": 15
+            }
+        ],
+        "recommended_format": "Video",
+        "minimum_posts": 2,
+        "limitations": [
+            "Based on observed historical engagement.",
+            "Content format alone does not determine performance.",
+            "Synthetic data limits real-world applicability."
+        ]
+    },
+    "platform_strategy": {
+        "brand_name": "EcoBloom",
+        "platform_rankings": [
+            {
+                "platform": "Facebook",
+                "average_engagement": 5.75,
+                "median_engagement": 5.62,
+                "post_count": 24
+            },
+            {
+                "platform": "Instagram",
+                "average_engagement": 5.27,
+                "median_engagement": 4.87,
+                "post_count": 30
+            },
+            {
+                "platform": "LinkedIn",
+                "average_engagement": 4.78,
+                "median_engagement": 4.85,
+                "post_count": 46
+            }
+        ],
+        "highest_average_engagement_platform": "Facebook",
+        "platform_strategies": {
+            "Instagram": {
+                "posting_schedule": {
+                    "brand_name": "EcoBloom",
+                    "platform": "Instagram",
+                    "total_posts": 30,
+                    "best_hours": [
+                        {
+                            "hour": 20,
+                            "average_engagement": 6.09,
+                            "median_engagement": 5.88,
+                            "post_count": 6,
+                            "formatted_time": "20:00"
+                        },
+                        {
+                            "hour": 12,
+                            "average_engagement": 5.56,
+                            "median_engagement": 5.56,
+                            "post_count": 5,
+                            "formatted_time": "12:00"
+                        },
+                        {
+                            "hour": 8,
+                            "average_engagement": 5.42,
+                            "median_engagement": 4.65,
+                            "post_count": 4,
+                            "formatted_time": "08:00"
+                        },
+                        {
+                            "hour": 10,
+                            "average_engagement": 5.07,
+                            "median_engagement": 3.61,
+                            "post_count": 5,
+                            "formatted_time": "10:00"
+                        },
+                        {
+                            "hour": 15,
+                            "average_engagement": 5.01,
+                            "median_engagement": 5.0,
+                            "post_count": 7,
+                            "formatted_time": "15:00"
+                        }
+                    ],
+                    "best_days": [
+                        {
+                            "day": "Tuesday",
+                            "average_engagement": 6.87,
+                            "median_engagement": 4.98,
+                            "post_count": 3
+                        },
+                        {
+                            "day": "Friday",
+                            "average_engagement": 6.66,
+                            "median_engagement": 5.78,
+                            "post_count": 6
+                        },
+                        {
+                            "day": "Sunday",
+                            "average_engagement": 5.85,
+                            "median_engagement": 5.76,
+                            "post_count": 5
+                        },
+                        {
+                            "day": "Wednesday",
+                            "average_engagement": 5.37,
+                            "median_engagement": 5.37,
+                            "post_count": 2
+                        },
+                        {
+                            "day": "Monday",
+                            "average_engagement": 4.43,
+                            "median_engagement": 4.64,
+                            "post_count": 6
+                        }
+                    ],
+                    "best_time_slots": [
+                        {
+                            "time_slot": "Friday 15:00",
+                            "average_engagement": 7.33,
+                            "median_engagement": 7.33,
+                            "post_count": 2
+                        },
+                        {
+                            "time_slot": "Sunday 20:00",
+                            "average_engagement": 6.39,
+                            "median_engagement": 6.0,
+                            "post_count": 3
+                        },
+                        {
+                            "time_slot": "Thursday 08:00",
+                            "average_engagement": 6.2,
+                            "median_engagement": 6.2,
+                            "post_count": 2
+                        },
+                        {
+                            "time_slot": "Friday 12:00",
+                            "average_engagement": 5.28,
+                            "median_engagement": 5.28,
+                            "post_count": 2
+                        },
+                        {
+                            "time_slot": "Thursday 15:00",
+                            "average_engagement": 2.43,
+                            "median_engagement": 2.43,
+                            "post_count": 2
+                        }
+                    ],
+                    "recommended_schedule": {
+                        "time_slot": "Friday 15:00",
+                        "average_engagement": 7.33,
+                        "median_engagement": 7.33,
+                        "post_count": 2
+                    },
+                    "valid_timestamp_posts": 30,
+                    "minimum_posts": 2,
+                    "limitations": [
+                        "Based on historical average engagement.",
+                        "Dataset timezone is not independently verified.",
+                        "Small sample sizes may produce unstable rankings.",
+                        "Historical association does not establish causation."
+                    ]
+                },
+                "content_formats": {
+                    "brand_name": "EcoBloom",
+                    "platform": "Instagram",
+                    "total_posts": 30,
+                    "format_rankings": [
+                        {
+                            "content_format": "Video",
+                            "average_engagement": 7.31,
+                            "median_engagement": 5.76,
+                            "post_count": 7
+                        },
+                        {
+                            "content_format": "Carousel",
+                            "average_engagement": 4.84,
+                            "median_engagement": 5.23,
+                            "post_count": 8
+                        },
+                        {
+                            "content_format": "Image",
+                            "average_engagement": 4.56,
+                            "median_engagement": 4.5,
+                            "post_count": 15
+                        }
+                    ],
+                    "recommended_format": "Video",
+                    "minimum_posts": 2,
+                    "limitations": [
+                        "Based on observed historical engagement.",
+                        "Content format alone does not determine performance.",
+                        "Synthetic data limits real-world applicability."
+                    ]
+                }
+            },
+            "Facebook": {
+                "posting_schedule": {
+                    "brand_name": "EcoBloom",
+                    "platform": "Facebook",
+                    "total_posts": 24,
+                    "best_hours": [
+                        {
+                            "hour": 18,
+                            "average_engagement": 6.43,
+                            "median_engagement": 6.97,
+                            "post_count": 3,
+                            "formatted_time": "18:00"
+                        },
+                        {
+                            "hour": 8,
+                            "average_engagement": 6.28,
+                            "median_engagement": 6.03,
+                            "post_count": 6,
+                            "formatted_time": "08:00"
+                        },
+                        {
+                            "hour": 10,
+                            "average_engagement": 5.85,
+                            "median_engagement": 5.85,
+                            "post_count": 2,
+                            "formatted_time": "10:00"
+                        },
+                        {
+                            "hour": 12,
+                            "average_engagement": 5.46,
+                            "median_engagement": 5.77,
+                            "post_count": 7,
+                            "formatted_time": "12:00"
+                        },
+                        {
+                            "hour": 20,
+                            "average_engagement": 5.42,
+                            "median_engagement": 4.7,
+                            "post_count": 4,
+                            "formatted_time": "20:00"
+                        }
+                    ],
+                    "best_days": [
+                        {
+                            "day": "Wednesday",
+                            "average_engagement": 6.96,
+                            "median_engagement": 7.1,
+                            "post_count": 5
+                        },
+                        {
+                            "day": "Sunday",
+                            "average_engagement": 6.15,
+                            "median_engagement": 6.18,
+                            "post_count": 6
+                        },
+                        {
+                            "day": "Friday",
+                            "average_engagement": 5.71,
+                            "median_engagement": 4.94,
+                            "post_count": 3
+                        },
+                        {
+                            "day": "Monday",
+                            "average_engagement": 5.49,
+                            "median_engagement": 5.49,
+                            "post_count": 2
+                        },
+                        {
+                            "day": "Tuesday",
+                            "average_engagement": 4.97,
+                            "median_engagement": 4.79,
+                            "post_count": 3
+                        }
+                    ],
+                    "best_time_slots": [
+                        {
+                            "time_slot": "Wednesday 12:00",
+                            "average_engagement": 8.0,
+                            "median_engagement": 8.0,
+                            "post_count": 2
+                        },
+                        {
+                            "time_slot": "Wednesday 18:00",
+                            "average_engagement": 7.62,
+                            "median_engagement": 7.62,
+                            "post_count": 2
+                        },
+                        {
+                            "time_slot": "Sunday 20:00",
+                            "average_engagement": 7.24,
+                            "median_engagement": 7.24,
+                            "post_count": 2
+                        },
+                        {
+                            "time_slot": "Sunday 08:00",
+                            "average_engagement": 6.63,
+                            "median_engagement": 6.58,
+                            "post_count": 3
+                        }
+                    ],
+                    "recommended_schedule": {
+                        "time_slot": "Wednesday 12:00",
+                        "average_engagement": 8.0,
+                        "median_engagement": 8.0,
+                        "post_count": 2
+                    },
+                    "valid_timestamp_posts": 24,
+                    "minimum_posts": 2,
+                    "limitations": [
+                        "Based on historical average engagement.",
+                        "Dataset timezone is not independently verified.",
+                        "Small sample sizes may produce unstable rankings.",
+                        "Historical association does not establish causation."
+                    ]
+                },
+                "content_formats": {
+                    "brand_name": "EcoBloom",
+                    "platform": "Facebook",
+                    "total_posts": 24,
+                    "format_rankings": [
+                        {
+                            "content_format": "Video",
+                            "average_engagement": 7.07,
+                            "median_engagement": 6.98,
+                            "post_count": 6
+                        },
+                        {
+                            "content_format": "Carousel",
+                            "average_engagement": 6.52,
+                            "median_engagement": 6.97,
+                            "post_count": 5
+                        },
+                        {
+                            "content_format": "Image",
+                            "average_engagement": 4.85,
+                            "median_engagement": 5.22,
+                            "post_count": 13
+                        }
+                    ],
+                    "recommended_format": "Video",
+                    "minimum_posts": 2,
+                    "limitations": [
+                        "Based on observed historical engagement.",
+                        "Content format alone does not determine performance.",
+                        "Synthetic data limits real-world applicability."
+                    ]
+                }
+            },
+            "LinkedIn": {
+                "posting_schedule": {
+                    "brand_name": "EcoBloom",
+                    "platform": "LinkedIn",
+                    "total_posts": 46,
+                    "best_hours": [
+                        {
+                            "hour": 12,
+                            "average_engagement": 5.69,
+                            "median_engagement": 5.34,
+                            "post_count": 8,
+                            "formatted_time": "12:00"
+                        },
+                        {
+                            "hour": 15,
+                            "average_engagement": 5.21,
+                            "median_engagement": 5.26,
+                            "post_count": 9,
+                            "formatted_time": "15:00"
+                        },
+                        {
+                            "hour": 18,
+                            "average_engagement": 4.57,
+                            "median_engagement": 4.58,
+                            "post_count": 10,
+                            "formatted_time": "18:00"
+                        },
+                        {
+                            "hour": 10,
+                            "average_engagement": 4.44,
+                            "median_engagement": 4.51,
+                            "post_count": 7,
+                            "formatted_time": "10:00"
+                        },
+                        {
+                            "hour": 20,
+                            "average_engagement": 4.31,
+                            "median_engagement": 4.31,
+                            "post_count": 2,
+                            "formatted_time": "20:00"
+                        }
+                    ],
+                    "best_days": [
+                        {
+                            "day": "Monday",
+                            "average_engagement": 5.8,
+                            "median_engagement": 6.22,
+                            "post_count": 6
+                        },
+                        {
+                            "day": "Wednesday",
+                            "average_engagement": 5.62,
+                            "median_engagement": 5.26,
+                            "post_count": 8
+                        },
+                        {
+                            "day": "Saturday",
+                            "average_engagement": 4.95,
+                            "median_engagement": 5.38,
+                            "post_count": 7
+                        },
+                        {
+                            "day": "Thursday",
+                            "average_engagement": 4.9,
+                            "median_engagement": 5.06,
+                            "post_count": 8
+                        },
+                        {
+                            "day": "Friday",
+                            "average_engagement": 4.11,
+                            "median_engagement": 3.28,
+                            "post_count": 5
+                        }
+                    ],
+                    "best_time_slots": [
+                        {
+                            "time_slot": "Wednesday 08:00",
+                            "average_engagement": 6.73,
+                            "median_engagement": 6.73,
+                            "post_count": 2
+                        },
+                        {
+                            "time_slot": "Wednesday 12:00",
+                            "average_engagement": 6.26,
+                            "median_engagement": 6.26,
+                            "post_count": 2
+                        },
+                        {
+                            "time_slot": "Monday 15:00",
+                            "average_engagement": 5.76,
+                            "median_engagement": 5.76,
+                            "post_count": 2
+                        },
+                        {
+                            "time_slot": "Saturday 12:00",
+                            "average_engagement": 5.7,
+                            "median_engagement": 5.7,
+                            "post_count": 2
+                        },
+                        {
+                            "time_slot": "Thursday 10:00",
+                            "average_engagement": 5.43,
+                            "median_engagement": 6.1,
+                            "post_count": 3
+                        }
+                    ],
+                    "recommended_schedule": {
+                        "time_slot": "Wednesday 08:00",
+                        "average_engagement": 6.73,
+                        "median_engagement": 6.73,
+                        "post_count": 2
+                    },
+                    "valid_timestamp_posts": 46,
+                    "minimum_posts": 2,
+                    "limitations": [
+                        "Based on historical average engagement.",
+                        "Dataset timezone is not independently verified.",
+                        "Small sample sizes may produce unstable rankings.",
+                        "Historical association does not establish causation."
+                    ]
+                },
+                "content_formats": {
+                    "brand_name": "EcoBloom",
+                    "platform": "LinkedIn",
+                    "total_posts": 46,
+                    "format_rankings": [
+                        {
+                            "content_format": "Video",
+                            "average_engagement": 5.77,
+                            "median_engagement": 5.96,
+                            "post_count": 10
+                        },
+                        {
+                            "content_format": "Carousel",
+                            "average_engagement": 4.65,
+                            "median_engagement": 4.54,
+                            "post_count": 10
+                        },
+                        {
+                            "content_format": "Image",
+                            "average_engagement": 4.44,
+                            "median_engagement": 4.58,
+                            "post_count": 26
+                        }
+                    ],
+                    "recommended_format": "Video",
+                    "minimum_posts": 2,
+                    "limitations": [
+                        "Based on observed historical engagement.",
+                        "Content format alone does not determine performance.",
+                        "Synthetic data limits real-world applicability."
+                    ]
+                }
+            }
+        }
+    },
+    "generated_at": "2026-12-12T15:06:28.685290",
+    "disclaimer": "Recommendations are derived from historical data and do not guarantee future engagement."
+}

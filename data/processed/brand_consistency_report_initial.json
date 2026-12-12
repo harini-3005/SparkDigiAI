@@ -1,0 +1,2346 @@
+{
+    "summary": {
+        "total_posts": 100,
+        "average_consistency": 44.07,
+        "consistent": 57,
+        "needs_improvement": 33,
+        "inconsistent": 10,
+        "average_evidence_coverage": 81.0
+    },
+    "results": [
+        {
+            "post_id": "POST_100",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Choose better for yourself and the planet. Create a healthier and greener home. Try this small change today.",
+            "consistency_score": 56.31,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 3.18,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": 100.0,
+                "visual_alignment": 95.18
+            },
+            "evidence_coverage": 100,
+            "preferred_matches": [
+                "greener",
+                "planet"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment."
+            ]
+        },
+        {
+            "post_id": "POST_099",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Let's grow a greener future together. Protect the planet for future generations. What sustainable swap will you make next?",
+            "consistency_score": 65.11,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 15.55,
+                "vocabulary_alignment": 100.0,
+                "tone_alignment": 100.0,
+                "visual_alignment": 94.43
+            },
+            "evidence_coverage": 100,
+            "preferred_matches": [
+                "sustainable",
+                "greener",
+                "planet",
+                "future generations"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment."
+            ]
+        },
+        {
+            "post_id": "POST_098",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Simple choices can create lasting impact. Choose conscious fashion every day. Explore more conscious choices.",
+            "consistency_score": 58.26,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 19.19,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": 100.0,
+                "visual_alignment": 87.93
+            },
+            "evidence_coverage": 100,
+            "preferred_matches": [
+                "conscious"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment."
+            ]
+        },
+        {
+            "post_id": "POST_097",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Let's grow a greener future together. Take one small step towards zero waste. Join our green community.",
+            "consistency_score": 64.41,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 23.82,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": 100.0,
+                "visual_alignment": 94.4
+            },
+            "evidence_coverage": 100,
+            "preferred_matches": [
+                "greener",
+                "zero waste"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment."
+            ]
+        },
+        {
+            "post_id": "POST_096",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Live consciously and inspire change. Discover the power of natural ingredients. Join our green community.",
+            "consistency_score": 53.91,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 12.62,
+                "vocabulary_alignment": 50.0,
+                "tone_alignment": 100.0,
+                "visual_alignment": 94.29
+            },
+            "evidence_coverage": 100,
+            "preferred_matches": [],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment."
+            ]
+        },
+        {
+            "post_id": "POST_095",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "STOP THINKING AND START BUYING NOW!",
+            "consistency_score": 14.69,
+            "classification": "Inconsistent",
+            "component_scores": {
+                "semantic_alignment": 0.0,
+                "vocabulary_alignment": 50.0,
+                "tone_alignment": null,
+                "visual_alignment": 8.77
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable.",
+                "Low visual alignment."
+            ]
+        },
+        {
+            "post_id": "POST_094",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Together, we can make a difference. Care for your skin and the planet. Tell us your favourite green tip.",
+            "consistency_score": 41.73,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 4.04,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 93.83
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "planet"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_093",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Every mindful choice matters. Carry your essentials sustainably. Start your eco-friendly journey today.",
+            "consistency_score": 58.06,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 32.51,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 87.21
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "eco-friendly",
+                "mindful"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_092",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Let's grow a greener future together. Make your morning routine greener. What sustainable swap will you make next?",
+            "consistency_score": 46.02,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 7.95,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 88.19
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_091",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Let's grow a greener future together. Stay hydrated and reduce plastic waste. Join our green community.",
+            "consistency_score": 45.76,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 17.17,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 83.69
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_090",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Every mindful choice matters. Create a healthier and greener home. What sustainable swap will you make next?",
+            "consistency_score": 51.04,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 11.32,
+                "vocabulary_alignment": 95.0,
+                "tone_alignment": null,
+                "visual_alignment": 86.5
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "greener",
+                "mindful"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_089",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Simple choices can create lasting impact. Protect the planet for future generations. Start your eco-friendly journey today.",
+            "consistency_score": 65.33,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 36.01,
+                "vocabulary_alignment": 95.0,
+                "tone_alignment": null,
+                "visual_alignment": 94.32
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "eco-friendly",
+                "planet",
+                "future generations"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_088",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Let's grow a greener future together. Choose conscious fashion every day. Inspire someone to live sustainably.",
+            "consistency_score": 47.65,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 11.84,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 86.92
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "conscious",
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_087",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Our competitors are terrible. Only buy from us!",
+            "consistency_score": 14.59,
+            "classification": "Inconsistent",
+            "component_scores": {
+                "semantic_alignment": 0.0,
+                "vocabulary_alignment": 50.0,
+                "tone_alignment": null,
+                "visual_alignment": 8.36
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable.",
+                "Low visual alignment."
+            ]
+        },
+        {
+            "post_id": "POST_086",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Every mindful choice matters. Discover the power of natural ingredients. Save this post for later.",
+            "consistency_score": 43.13,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 6.68,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 94.16
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "mindful"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_085",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Make sustainability part of your everyday life. Small packaging changes make a difference. Tag someone who loves sustainable living.",
+            "consistency_score": 44.95,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 15.91,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 82.98
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_084",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Every mindful choice matters. Care for your skin and the planet. Tag someone who loves sustainable living.",
+            "consistency_score": 55.68,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 17.79,
+                "vocabulary_alignment": 95.0,
+                "tone_alignment": null,
+                "visual_alignment": 92.16
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "planet",
+                "mindful"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_083",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Choose better for yourself and the planet. Carry your essentials sustainably. Share your sustainable habits with us.",
+            "consistency_score": 49.04,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 13.93,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 88.32
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "planet"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_082",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Throw away your old products and buy new ones!",
+            "consistency_score": 14.06,
+            "classification": "Inconsistent",
+            "component_scores": {
+                "semantic_alignment": 0.0,
+                "vocabulary_alignment": 50.0,
+                "tone_alignment": null,
+                "visual_alignment": 6.24
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable.",
+                "Low visual alignment."
+            ]
+        },
+        {
+            "post_id": "POST_081",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Let's grow a greener future together. Stay hydrated and reduce plastic waste. Save this post for later.",
+            "consistency_score": 41.89,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 5.25,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 92.06
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_080",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Simple choices can create lasting impact. Create a healthier and greener home. Share your sustainable habits with us.",
+            "consistency_score": 50.75,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 14.41,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 94.18
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_079",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Make sustainability part of your everyday life. Protect the planet for future generations. Join our green community.",
+            "consistency_score": 57.12,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 27.22,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 94.06
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "planet",
+                "future generations"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_078",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Small steps create big changes. Choose conscious fashion every day. Tag someone who loves sustainable living.",
+            "consistency_score": 47.5,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 17.6,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 74.82
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "conscious"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_077",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "A greener tomorrow starts today. Take one small step towards zero waste. Save this post for later.",
+            "consistency_score": 48.43,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 9.09,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 95.55
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "greener",
+                "zero waste"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_076",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Together, we can make a difference. Discover the power of natural ingredients. Join our green community.",
+            "consistency_score": 39.48,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 13.96,
+                "vocabulary_alignment": 50.0,
+                "tone_alignment": null,
+                "visual_alignment": 80.02
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_075",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Simple choices can create lasting impact. Small packaging changes make a difference. Inspire someone to live sustainably.",
+            "consistency_score": 36.65,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 2.37,
+                "vocabulary_alignment": 50.0,
+                "tone_alignment": null,
+                "visual_alignment": 91.88
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_074",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "A greener tomorrow starts today. Care for your skin and the planet. Share your sustainable habits with us.",
+            "consistency_score": 50.81,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 14.68,
+                "vocabulary_alignment": 95.0,
+                "tone_alignment": null,
+                "visual_alignment": 78.87
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "greener",
+                "planet"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_073",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Small steps create big changes. Carry your essentials sustainably. What sustainable swap will you make next?",
+            "consistency_score": 40.03,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 3.95,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 87.21
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_072",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Choose better for yourself and the planet. Make your morning routine greener. Try this small change today.",
+            "consistency_score": 45.89,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 3.18,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 97.21
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "greener",
+                "planet"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_071",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Sustainable living can be simple. Stay hydrated and reduce plastic waste. Tag someone who loves sustainable living.",
+            "consistency_score": 48.71,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 19.51,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 90.82
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_070",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Live consciously and inspire change. Create a healthier and greener home. Tell us your favourite green tip.",
+            "consistency_score": 37.91,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 3.24,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 80.17
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_069",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Together, we can make a difference. Protect the planet for future generations. Tag someone who loves sustainable living.",
+            "consistency_score": 55.12,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 19.61,
+                "vocabulary_alignment": 95.0,
+                "tone_alignment": null,
+                "visual_alignment": 86.26
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "planet",
+                "future generations"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_068",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Choose better for yourself and the planet. Choose conscious fashion every day. Explore more conscious choices.",
+            "consistency_score": 50.1,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 20.1,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 80.22
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "conscious",
+                "planet"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_067",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Sustainable living can be simple. Take one small step towards zero waste. Share your sustainable habits with us.",
+            "consistency_score": 58.55,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 29.25,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 95.7
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "zero waste"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_066",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Together, we can make a difference. Discover the power of natural ingredients. What sustainable swap will you make next?",
+            "consistency_score": 38.38,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 4.22,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 80.09
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_065",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Small steps create big changes. Small packaging changes make a difference. Tag someone who loves sustainable living.",
+            "consistency_score": 43.87,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 9.31,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 91.85
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_064",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Every mindful choice matters. Care for your skin and the planet. Tell us your favourite green tip.",
+            "consistency_score": 44.65,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 9.82,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 78.96
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "planet",
+                "mindful"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_063",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Live consciously and inspire change. Carry your essentials sustainably. Start your eco-friendly journey today.",
+            "consistency_score": 49.76,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 26.81,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 80.41
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "eco-friendly"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_062",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Small steps create big changes. Make your morning routine greener. Save this post for later.",
+            "consistency_score": 39.16,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 1.73,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 88.19
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_061",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "A greener tomorrow starts today. Stay hydrated and reduce plastic waste. Explore more conscious choices.",
+            "consistency_score": 49.58,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 13.13,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 92.05
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "conscious",
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_060",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Sustainable living can be simple. Create a healthier and greener home. Explore more conscious choices.",
+            "consistency_score": 56.53,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 22.37,
+                "vocabulary_alignment": 95.0,
+                "tone_alignment": null,
+                "visual_alignment": 86.38
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "conscious",
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_059",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Let's grow a greener future together. Protect the planet for future generations. What sustainable swap will you make next?",
+            "consistency_score": 56.39,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 15.77,
+                "vocabulary_alignment": 100.0,
+                "tone_alignment": null,
+                "visual_alignment": 94.0
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "greener",
+                "planet",
+                "future generations"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_058",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Choose better for yourself and the planet. Choose conscious fashion every day. Inspire someone to live sustainably.",
+            "consistency_score": 47.23,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 10.36,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 88.19
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "conscious",
+                "planet"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_057",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Together, we can make a difference. Take one small step towards zero waste. Tell us your favourite green tip.",
+            "consistency_score": 42.93,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 10.22,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 86.27
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "zero waste"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_056",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Small steps create big changes. Discover the power of natural ingredients. Save this post for later.",
+            "consistency_score": 36.28,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 0.64,
+                "vocabulary_alignment": 50.0,
+                "tone_alignment": null,
+                "visual_alignment": 93.82
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_055",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Let's grow a greener future together. Small packaging changes make a difference. Share your sustainable habits with us.",
+            "consistency_score": 47.96,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 14.37,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 83.08
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_054",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Together, we can make a difference. Care for your skin and the planet. Start your eco-friendly journey today.",
+            "consistency_score": 56.74,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 31.02,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 84.92
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "eco-friendly",
+                "planet"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_053",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Make sustainability part of your everyday life. Carry your essentials sustainably. Share your sustainable habits with us.",
+            "consistency_score": 44.32,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 18.72,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 74.82
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_052",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Every mindful choice matters. Make your morning routine greener. Tell us your favourite green tip.",
+            "consistency_score": 48.4,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 9.1,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 95.38
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "greener",
+                "mindful"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_051",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Every mindful choice matters. Stay hydrated and reduce plastic waste. Tell us your favourite green tip.",
+            "consistency_score": 40.46,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 9.46,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 77.91
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "mindful"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_050",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Sustainable living can be simple. Create a healthier and greener home. Inspire someone to live sustainably.",
+            "consistency_score": 47.33,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 11.5,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 86.31
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_049",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Live consciously and inspire change. Protect the planet for future generations. Try this small change today.",
+            "consistency_score": 45.86,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 8.64,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 86.18
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "planet",
+                "future generations"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_048",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Simple choices can create lasting impact. Choose conscious fashion every day. Tell us your favourite green tip.",
+            "consistency_score": 40.82,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 11.83,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 74.63
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "conscious"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_047",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Sustainable living can be simple. Take one small step towards zero waste. Join our green community.",
+            "consistency_score": 60.0,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 32.25,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 95.51
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "zero waste"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_046",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Simple choices can create lasting impact. Discover the power of natural ingredients. Share your sustainable habits with us.",
+            "consistency_score": 44.38,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 13.09,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 86.33
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_045",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Let's grow a greener future together. Small packaging changes make a difference. Save this post for later.",
+            "consistency_score": 41.01,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 3.56,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 91.92
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_044",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Choose better for yourself and the planet. Care for your skin and the planet. Explore more conscious choices.",
+            "consistency_score": 50.49,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 14.11,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 93.73
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "conscious",
+                "planet"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_043",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Simple choices can create lasting impact. Carry your essentials sustainably. Save this post for later.",
+            "consistency_score": 35.63,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 2.54,
+                "vocabulary_alignment": 50.0,
+                "tone_alignment": null,
+                "visual_alignment": 87.45
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_042",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Live consciously and inspire change. Make your morning routine greener. Explore more conscious choices.",
+            "consistency_score": 46.34,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 11.58,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 82.21
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "conscious",
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_041",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Live consciously and inspire change. Stay hydrated and reduce plastic waste. Tell us your favourite green tip.",
+            "consistency_score": 35.27,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 3.75,
+                "vocabulary_alignment": 50.0,
+                "tone_alignment": null,
+                "visual_alignment": 83.59
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_040",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Small steps create big changes. Create a healthier and greener home. Explore more conscious choices.",
+            "consistency_score": 49.39,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 11.72,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 94.11
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "conscious",
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_039",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "A greener tomorrow starts today. Protect the planet for future generations. Join our green community.",
+            "consistency_score": 58.39,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 22.24,
+                "vocabulary_alignment": 95.0,
+                "tone_alignment": null,
+                "visual_alignment": 94.07
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "greener",
+                "planet",
+                "future generations"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_038",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Together, we can make a difference. Choose conscious fashion every day. Tag someone who loves sustainable living.",
+            "consistency_score": 51.76,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 19.42,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 88.18
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "conscious"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_037",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Sustainable living can be simple. Take one small step towards zero waste. What sustainable swap will you make next?",
+            "consistency_score": 54.54,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 21.94,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 94.27
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "zero waste"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_036",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Spend more and impress everyone!",
+            "consistency_score": 12.58,
+            "classification": "Inconsistent",
+            "component_scores": {
+                "semantic_alignment": 0.0,
+                "vocabulary_alignment": 50.0,
+                "tone_alignment": null,
+                "visual_alignment": 0.3
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable.",
+                "Low visual alignment."
+            ]
+        },
+        {
+            "post_id": "POST_035",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Let's grow a greener future together. Small packaging changes make a difference. Save this post for later.",
+            "consistency_score": 40.7,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 3.6,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 90.59
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_034",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "A greener tomorrow starts today. Care for your skin and the planet. Tag someone who loves sustainable living.",
+            "consistency_score": 51.25,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 12.5,
+                "vocabulary_alignment": 95.0,
+                "tone_alignment": null,
+                "visual_alignment": 85.0
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "greener",
+                "planet"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_033",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Live consciously and inspire change. Carry your essentials sustainably. Inspire someone to live sustainably.",
+            "consistency_score": 32.92,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 0.59,
+                "vocabulary_alignment": 50.0,
+                "tone_alignment": null,
+                "visual_alignment": 80.48
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_032",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Plastic is convenient. Why bother changing?",
+            "consistency_score": 13.36,
+            "classification": "Inconsistent",
+            "component_scores": {
+                "semantic_alignment": 0.0,
+                "vocabulary_alignment": 50.0,
+                "tone_alignment": null,
+                "visual_alignment": 3.43
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable.",
+                "Low visual alignment."
+            ]
+        },
+        {
+            "post_id": "POST_031",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Together, we can make a difference. Stay hydrated and reduce plastic waste. Explore more conscious choices.",
+            "consistency_score": 45.8,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 13.07,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 92.04
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "conscious"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_030",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Simple choices can create lasting impact. Create a healthier and greener home. Join our green community.",
+            "consistency_score": 47.6,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 15.48,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 94.42
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_029",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Who cares about sustainability? Just shop!",
+            "consistency_score": 17.9,
+            "classification": "Inconsistent",
+            "component_scores": {
+                "semantic_alignment": 8.27,
+                "vocabulary_alignment": 50.0,
+                "tone_alignment": null,
+                "visual_alignment": 5.06
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable.",
+                "Low visual alignment."
+            ]
+        },
+        {
+            "post_id": "POST_028",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Together, we can make a difference. Choose conscious fashion every day. Save this post for later.",
+            "consistency_score": 42.82,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 9.68,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 86.9
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "conscious"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_027",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Simple choices can create lasting impact. Take one small step towards zero waste. Join our green community.",
+            "consistency_score": 47.23,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 21.9,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 80.12
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "zero waste"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_026",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Together, we can make a difference. Discover the power of natural ingredients. Save this post for later.",
+            "consistency_score": 32.88,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 0.72,
+                "vocabulary_alignment": 50.0,
+                "tone_alignment": null,
+                "visual_alignment": 80.07
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_025",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Small steps create big changes. Small packaging changes make a difference. Start your eco-friendly journey today.",
+            "consistency_score": 51.66,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 24.88,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 91.88
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "eco-friendly"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_024",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Choose better for yourself and the planet. Care for your skin and the planet. Share your sustainable habits with us.",
+            "consistency_score": 51.15,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 15.45,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 93.7
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "planet"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_023",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "A greener tomorrow starts today. Carry your essentials sustainably. Tell us your favourite green tip.",
+            "consistency_score": 38.0,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 3.3,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 80.41
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_022",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Simple choices can create lasting impact. Make your morning routine greener. Tag someone who loves sustainable living.",
+            "consistency_score": 46.7,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 12.3,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 82.22
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_021",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Choose better for yourself and the planet. Stay hydrated and reduce plastic waste. Try this small change today.",
+            "consistency_score": 37.55,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 3.6,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 77.99
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "planet"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_020",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Let's grow a greener future together. Create a healthier and greener home. Share your sustainable habits with us.",
+            "consistency_score": 49.44,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 15.69,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 86.39
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_019",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Small steps create big changes. Protect the planet for future generations. What sustainable swap will you make next?",
+            "consistency_score": 53.98,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 12.66,
+                "vocabulary_alignment": 95.0,
+                "tone_alignment": null,
+                "visual_alignment": 95.6
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "planet",
+                "future generations"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_018",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Hurry up! Buy more before everyone else!",
+            "consistency_score": 5.04,
+            "classification": "Inconsistent",
+            "component_scores": {
+                "semantic_alignment": 0.0,
+                "vocabulary_alignment": 20.0,
+                "tone_alignment": null,
+                "visual_alignment": 0.17
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [],
+            "avoided_matches": [
+                "hurry up"
+            ],
+            "reasons": [
+                "Low semantic alignment.",
+                "Low vocabulary alignment.",
+                "Tone Alignment: Evidence unavailable.",
+                "Low visual alignment.",
+                "Off-brand vocabulary: hurry up"
+            ]
+        },
+        {
+            "post_id": "POST_017",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Sustainable living can be simple. Take one small step towards zero waste. Try this small change today.",
+            "consistency_score": 52.04,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 17.11,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 93.95
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "zero waste"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_016",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Live consciously and inspire change. Discover the power of natural ingredients. Tell us your favourite green tip.",
+            "consistency_score": 33.61,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 2.17,
+                "vocabulary_alignment": 50.0,
+                "tone_alignment": null,
+                "visual_alignment": 80.09
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_015",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Luxury is everything. Waste doesn't matter.",
+            "consistency_score": 16.4,
+            "classification": "Inconsistent",
+            "component_scores": {
+                "semantic_alignment": 2.03,
+                "vocabulary_alignment": 50.0,
+                "tone_alignment": null,
+                "visual_alignment": 11.56
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable.",
+                "Low visual alignment."
+            ]
+        },
+        {
+            "post_id": "POST_014",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Forget the environment. Discounts are all that matter.",
+            "consistency_score": 14.07,
+            "classification": "Inconsistent",
+            "component_scores": {
+                "semantic_alignment": 0.0,
+                "vocabulary_alignment": 50.0,
+                "tone_alignment": null,
+                "visual_alignment": 6.26
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable.",
+                "Low visual alignment."
+            ]
+        },
+        {
+            "post_id": "POST_013",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Together, we can make a difference. Carry your essentials sustainably. Share your sustainable habits with us.",
+            "consistency_score": 41.66,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 13.4,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 74.85
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_012",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Every mindful choice matters. Make your morning routine greener. Save this post for later.",
+            "consistency_score": 46.01,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 7.93,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 88.19
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "greener",
+                "mindful"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_011",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Let's grow a greener future together. Stay hydrated and reduce plastic waste. Start your eco-friendly journey today.",
+            "consistency_score": 56.1,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 30.39,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 83.62
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "eco-friendly",
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_010",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Together, we can make a difference. Create a healthier and greener home. Tell us your favourite green tip.",
+            "consistency_score": 41.56,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 3.54,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 94.18
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_009",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Simple choices can create lasting impact. Protect the planet for future generations. Start your eco-friendly journey today.",
+            "consistency_score": 66.0,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 36.73,
+                "vocabulary_alignment": 95.0,
+                "tone_alignment": null,
+                "visual_alignment": 95.54
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "eco-friendly",
+                "planet",
+                "future generations"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_008",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Make sustainability part of your everyday life. Choose conscious fashion every day. Join our green community.",
+            "consistency_score": 51.39,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 26.84,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 86.89
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "conscious"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_007",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Choose better for yourself and the planet. Take one small step towards zero waste. Tell us your favourite green tip.",
+            "consistency_score": 49.56,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 11.35,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 95.55
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "planet",
+                "zero waste"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_006",
+            "brand_name": "EcoBloom",
+            "platform": "Facebook",
+            "caption": "Small steps create big changes. Discover the power of natural ingredients. Save this post for later.",
+            "consistency_score": 34.36,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 0.62,
+                "vocabulary_alignment": 50.0,
+                "tone_alignment": null,
+                "visual_alignment": 86.2
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_005",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Together, we can make a difference. Small packaging changes make a difference. Tag someone who loves sustainable living.",
+            "consistency_score": 44.2,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 9.97,
+                "vocabulary_alignment": 65.0,
+                "tone_alignment": null,
+                "visual_alignment": 91.88
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_004",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "BUY NOW!!! Cheapest products guaranteed!",
+            "consistency_score": 6.68,
+            "classification": "Inconsistent",
+            "component_scores": {
+                "semantic_alignment": 0.0,
+                "vocabulary_alignment": 20.0,
+                "tone_alignment": null,
+                "visual_alignment": 6.7
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [],
+            "avoided_matches": [
+                "buy now"
+            ],
+            "reasons": [
+                "Low semantic alignment.",
+                "Low vocabulary alignment.",
+                "Tone Alignment: Evidence unavailable.",
+                "Low visual alignment.",
+                "Off-brand vocabulary: buy now"
+            ]
+        },
+        {
+            "post_id": "POST_003",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "Small steps create big changes. Carry your essentials sustainably. Try this small change today.",
+            "consistency_score": 34.61,
+            "classification": "Needs Improvement",
+            "component_scores": {
+                "semantic_alignment": 0.62,
+                "vocabulary_alignment": 50.0,
+                "tone_alignment": null,
+                "visual_alignment": 87.21
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_002",
+            "brand_name": "EcoBloom",
+            "platform": "Instagram",
+            "caption": "Choose better for yourself and the planet. Make your morning routine greener. Share your sustainable habits with us.",
+            "consistency_score": 51.51,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 14.44,
+                "vocabulary_alignment": 95.0,
+                "tone_alignment": null,
+                "visual_alignment": 82.15
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "greener",
+                "planet"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        },
+        {
+            "post_id": "POST_001",
+            "brand_name": "EcoBloom",
+            "platform": "LinkedIn",
+            "caption": "A greener tomorrow starts today. Stay hydrated and reduce plastic waste. What sustainable swap will you make next?",
+            "consistency_score": 46.29,
+            "classification": "Consistent",
+            "component_scores": {
+                "semantic_alignment": 6.55,
+                "vocabulary_alignment": 80.0,
+                "tone_alignment": null,
+                "visual_alignment": 92.06
+            },
+            "evidence_coverage": 80,
+            "preferred_matches": [
+                "sustainable",
+                "greener"
+            ],
+            "avoided_matches": [],
+            "reasons": [
+                "Low semantic alignment.",
+                "Tone Alignment: Evidence unavailable."
+            ]
+        }
+    ]
+}

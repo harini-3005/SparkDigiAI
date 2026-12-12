@@ -1,0 +1,85 @@
+{
+    "total_tests": 12,
+    "passed": 12,
+    "failed": 0,
+    "test_pass_rate": 100.0,
+    "model_metrics": {
+        "mae": 1.9391,
+        "rmse": 2.1635,
+        "r2": 0.2039
+    },
+    "baseline": {
+        "method": "Training mean",
+        "mae": 1.8827,
+        "rmse": 2.4249,
+        "mae_improvement_percentage": -3.0
+    },
+    "results": [
+        {
+            "test": "Trained Model File Exists",
+            "passed": true,
+            "error": null
+        },
+        {
+            "test": "Model Loading",
+            "passed": true,
+            "error": null
+        },
+        {
+            "test": "Evaluation Metrics Validity",
+            "passed": true,
+            "error": null
+        },
+        {
+            "test": "Chronological Train-Test Split",
+            "passed": true,
+            "error": null
+        },
+        {
+            "test": "Feature Engineering",
+            "passed": true,
+            "error": null
+        },
+        {
+            "test": "Post-Publication Feature Leakage Check",
+            "passed": true,
+            "error": null
+        },
+        {
+            "test": "Engagement Prediction Validity",
+            "passed": true,
+            "error": null
+        },
+        {
+            "test": "All Supported Platforms",
+            "passed": true,
+            "error": null
+        },
+        {
+            "test": "Content Format Comparison",
+            "passed": true,
+            "error": null
+        },
+        {
+            "test": "Invalid Input Validation",
+            "passed": true,
+            "error": null
+        },
+        {
+            "test": "Prediction Database Persistence",
+            "passed": true,
+            "error": null
+        },
+        {
+            "test": "Held-Out Prediction Report",
+            "passed": true,
+            "error": null
+        }
+    ],
+    "limitations": [
+        "Functional tests do not measure real-world predictive accuracy.",
+        "The feature leakage check verifies known post-publication variables only.",
+        "The model uses a small synthetic dataset.",
+        "Random Forest may not outperform the baseline on every metric."
+    ]
+}

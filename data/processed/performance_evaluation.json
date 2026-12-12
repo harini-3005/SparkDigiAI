@@ -1,0 +1,82 @@
+{
+    "model": "Random Forest Regressor",
+    "brand_name": "EcoBloom",
+    "total_samples": 100,
+    "training_samples": 80,
+    "testing_samples": 20,
+    "split_method": "Chronological 80/20",
+    "target": "engagement_rate",
+    "metrics": {
+        "mae": 1.9391,
+        "rmse": 2.1635,
+        "r2": 0.2039
+    },
+    "baseline": {
+        "method": "Training mean",
+        "mae": 1.8827,
+        "rmse": 2.4249,
+        "mae_improvement_percentage": -3.0
+    },
+    "feature_importance": [
+        {
+            "feature": "caption_length",
+            "importance": 25.7327
+        },
+        {
+            "feature": "content_format_Video",
+            "importance": 19.9137
+        },
+        {
+            "feature": "day_of_week",
+            "importance": 12.3204
+        },
+        {
+            "feature": "word_count",
+            "importance": 11.907
+        },
+        {
+            "feature": "publishing_hour",
+            "importance": 11.7186
+        },
+        {
+            "feature": "content_format_Image",
+            "importance": 5.2387
+        },
+        {
+            "feature": "platform_LinkedIn",
+            "importance": 3.7662
+        },
+        {
+            "feature": "platform_Facebook",
+            "importance": 3.1411
+        },
+        {
+            "feature": "hashtag_count",
+            "importance": 2.6273
+        },
+        {
+            "feature": "platform_Instagram",
+            "importance": 2.5634
+        },
+        {
+            "feature": "content_format_Carousel",
+            "importance": 1.0709
+        }
+    ],
+    "training_period": {
+        "start": "2026-06-02 10:00:00",
+        "end": "2026-08-20 15:00:00"
+    },
+    "testing_period": {
+        "start": "2026-08-21 10:00:00",
+        "end": "2026-09-09 12:00:00"
+    },
+    "evaluated_at": "2026-12-12T14:57:39.302183",
+    "limitations": [
+        "Small historical dataset.",
+        "Synthetic demo data is not representative of real-world engagement.",
+        "Predictions are estimates, not guarantees.",
+        "No causal relationship is established.",
+        "Publishing times use dataset timestamps."
+    ]
+}

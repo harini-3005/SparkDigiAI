@@ -1,0 +1,69 @@
+{
+    "total_tests": 7,
+    "passed": 7,
+    "failed": 0,
+    "test_pass_rate": 100.0,
+    "semantic_analysis_completed": true,
+    "results": [
+        {
+            "test": "Exact Duplicate Detection",
+            "expected": "Exact Duplicate",
+            "actual": "Exact Duplicate",
+            "similarity": 100.0,
+            "passed": true
+        },
+        {
+            "test": "Case Insensitive Duplicate",
+            "expected": "Exact Duplicate",
+            "actual": "Exact Duplicate",
+            "similarity": 100.0,
+            "passed": true
+        },
+        {
+            "test": "Punctuation Normalization",
+            "expected": "Exact Duplicate",
+            "actual": "Exact Duplicate",
+            "similarity": 100.0,
+            "passed": true
+        },
+        {
+            "test": "Unrelated Content Detection",
+            "expected": "Low Similarity",
+            "actual": "Low Similarity",
+            "similarity": 0.0,
+            "passed": true
+        },
+        {
+            "test": "Original Caption Detection",
+            "expected": "Low Similarity",
+            "actual": "Low Similarity",
+            "similarity": 1.55,
+            "passed": true
+        },
+        {
+            "test": "Self-Match Exclusion",
+            "expected": "No self-match",
+            "actual": "No self-match",
+            "passed": true
+        },
+        {
+            "test": "Gemini Semantic Similarity",
+            "expected": "Three valid semantic scores",
+            "actual": "Semantic analysis completed",
+            "semantic_scores": [
+                0.8857,
+                0.8857,
+                0.7802
+            ],
+            "error": null,
+            "passed": true
+        }
+    ],
+    "limitations": [
+        "Small functional test suite.",
+        "Synthetic reference dataset.",
+        "Similarity thresholds are heuristic.",
+        "Semantic search uses lexical shortlisting.",
+        "Semantic integration test does not measure paraphrase detection accuracy."
+    ]
+}
